@@ -1,1 +1,1 @@
-[Swagger UI](dkettner/ticketing-system/doc/dist/index.html)
+[Swagger UI](doc/dist/index.html)
