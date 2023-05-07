@@ -1,1 +1,1 @@
-https://github.com/dkettner/ticketing-system/blob/main/doc/dist/index.html
+[Swagger UI](dkettner/ticketing-system/doc/dist/index.html)
