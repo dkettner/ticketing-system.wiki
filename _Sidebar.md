@@ -1,4 +1,5 @@
 ## Crazy Sidebar
 
-- [[Getting Started]]
-- [[Backend API Specification]]
+[[Getting Started]]
+
+[[Backend API Specification]]
