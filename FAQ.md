@@ -1,5 +1,5 @@
 <details>
-<summary>  Why do you not use TLS for encryption?</summary>
+<summary>  Why is there no TLS-encryption?</summary>
 
 > To use encryption you need to have CA-Certificates. 
 >
