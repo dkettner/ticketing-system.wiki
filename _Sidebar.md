@@ -1,5 +1,7 @@
 # Navigation
 
+## [[Home]]
+
 ## [[Getting Started]]
 
 - ### [Requirements](Getting-started#requirements)
@@ -9,4 +11,4 @@
 ***
 
 
-[[Backend API Specification]]
+##[[Backend API Specification]]
