@@ -1,1 +1,0 @@
-[Swagger UI](https://app.swaggerhub.com/apis-docs/dkettner/ticketing-system/0.2.0)
