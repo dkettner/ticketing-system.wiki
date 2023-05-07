@@ -1,6 +1,6 @@
 # Navigation
 
-## [[Home]]
+## **[[Home]]**
 
 ## [[Getting Started]]
 - ### [Requirements](Getting-started#requirements)
