@@ -12,4 +12,8 @@
 
 ### [[Backend API Specification]]
 
+***
+
+### [[FAQ]]
+
 <br>
