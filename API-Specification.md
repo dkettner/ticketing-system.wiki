@@ -1,1 +1,1 @@
-[Swagger UI](doc/dist/index.html)
+[Swagger UI](/ticketing-system/doc/dist/index.html)
