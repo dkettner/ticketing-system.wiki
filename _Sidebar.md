@@ -1,4 +1,4 @@
-## Crazy Sidebar
+# Navigation
 
 [[Getting Started]]
 
