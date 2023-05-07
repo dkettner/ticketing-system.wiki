@@ -3,12 +3,7 @@
 ## [[Home]]
 
 ## [[Getting Started]]
-
 - ### [Requirements](Getting-started#requirements)
 - ### [Installation](Getting-started#installation)
 
-
-***
-
-
-##[[Backend API Specification]]
+## [[Backend API Specification]]
