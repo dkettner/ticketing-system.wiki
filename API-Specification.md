@@ -1,1 +1,1 @@
-https://github.com/dkettner/ticketing-system/blob/main/doc/api-ui/index.html
+https://github.com/dkettner/ticketing-system/blob/main/doc/dist/index.html
