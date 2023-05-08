@@ -15,7 +15,7 @@
 
 ***
 
-### [[How to use the Ticketing System]]
+### [[Frontend tutorials]]
 
 ***
 
