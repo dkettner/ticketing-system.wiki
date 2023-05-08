@@ -15,6 +15,10 @@
 
 ***
 
+### [[How to use the Ticketing System]]
+
+***
+
 ### [[FAQ]]
 
 <br>
