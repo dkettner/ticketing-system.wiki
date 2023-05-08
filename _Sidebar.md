@@ -12,6 +12,7 @@
 ***
 
 ### [[Frontend Tutorials]]
+- ### [!! Definitions](Frontend-Tutorials#Definitions)
 - ### [!! Accounts](Frontend-Tutorials#Accounts)
 - ### [!! Projects](Frontend-Tutorials#Project)
 - ### [!! Tickets](Frontend-Tutorials#Ticket)
