@@ -9,3 +9,13 @@
 
 </details>
 
+<details>
+<summary> I found a bug / have a problem / want a feature.</summary>
+
+> Feel free to report all bugs by creating an issue. 
+>
+> If they are related to the backend, I will try to fix them as soon as possible. Fixing bugs related to the frontend might take longer because it is only meant to be a proof-of-concept.
+>
+> Feature requests are also welcome but please check the already planned [upcoming features](Roadmap) before creating a new issue.
+</details>
+
