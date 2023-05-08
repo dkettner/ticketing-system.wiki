@@ -15,7 +15,7 @@
 
 ***
 
-### [[Frontend tutorials]]
+### [[Frontend Tutorials]]
 
 ***
 
