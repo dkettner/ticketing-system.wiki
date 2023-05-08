@@ -16,9 +16,9 @@
 - [ ] scope-wide labels for tickets and projects
 - [ ] scope-wide project-templates -> will change the way that projects / phases get created and handled in the backend
 - [ ] scope-wide roles
-- [ ] adding a notifications center
+- [ ] notifications center
 - [ ] direct messages between users
-- [ ] adding a dashboard for a quick overview of due tickets, invitations, messages ...
+- [ ] dashboard for a quick overview of due tickets, invitations, messages ...
 - [ ] tracking the history of tickets: who changed what when
 - [ ] expanding docker compose to add a local root authority for validating self-signed certificates -> TLS-encryption in local network
 
