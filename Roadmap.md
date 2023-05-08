@@ -20,6 +20,7 @@
 - [ ] direct messages between users
 - [ ] dashboard for a quick overview of due tickets, invitations, messages ...
 - [ ] tracking the history of tickets: who changed what when
+- [ ] commenting on tickets with @mention
 - [ ] expanding docker compose to add a local root authority for validating self-signed certificates -> TLS-encryption in local network
 
 <br>
