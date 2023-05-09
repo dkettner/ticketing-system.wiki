@@ -72,7 +72,23 @@
 <details>
 <summary>Logging out</summary>
 
-> hey
+> 1. In the upper right corner you will see a round circle that has the first letter of your name on it. Hover over it with your mouse.
+>
+> [[/images/logging-out-0.png]]
+>
+> <br>
+>
+> 2. When hovering over the circle, a menu will drop down. Click on the option 'Logout'.
+>
+> [[/images/logging-out-1.png]]
+>
+> <br>
+>
+> 3. After logging out you will see the login page.
+>
+> [[/images/logging-out-2.png]]
+>
+> <br>
 </details>
 
 <details>
