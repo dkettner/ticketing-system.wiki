@@ -2,6 +2,20 @@
 ## Definitions
 ###
 
+| Name                     | Meaning |
+|--------------------------|---------|
+| User                     | A person that has an account on the Ticketing system to log into. |
+| Ticket                   | Tickets are tasks that need to be taken care of. They may have additional information like due dates. |
+| Project                  | A project is an organisational structure to manage tickets that belong together. These tickets are shown on a kanban board. |
+| Invitation               | sss |
+| Membership               | sss |
+| Role                     | sss |
+| Project Member           | sss |
+| Project Admin            | sss |
+
+| Assignee                 | sss |
+| Phase                    | A phase is a column in the kanban board of the project. Tickets will always belong to a phase and may be moved around to a different phase to indicate the progress or state of the ticket. |
+
 <br>
 
 ###
