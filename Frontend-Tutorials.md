@@ -11,7 +11,8 @@
 <details>
 <summary>Creating an account</summary>
 
-> hey
+> 1. When accessing the Ticketing System via your browser (by default: [[http://localhost:10000]]) you will first see this page. To create a new account click on the 'Sign Up' tab.
+> [[/images/create-account-0.png]]
 </details>
 
 <details>
