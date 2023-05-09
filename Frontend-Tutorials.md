@@ -13,6 +13,9 @@
 
 > 1. When accessing the Ticketing System via your browser (by default: [[http://localhost:10000]]) you will first see this page. To create a new account click on the 'Sign Up' tab.
 > [[/images/create-account-0.png]]
+> <br>
+> 2. Enter a name and a unique email (currently there is no email verification to just enter something you can easily remember). Also make sure that you enter the same password in both fields.
+> [[/images/create-account-1.png]]
 </details>
 
 <details>
