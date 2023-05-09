@@ -10,7 +10,7 @@
 ###
 ## Quickstart guide
 ###
-1. Download *docker-compose.yaml* from the [latest release](https://github.com/dkettner/ticketing-system/releases/tag/v0.1.0).
+1. Download *docker-compose.yaml* from the [latest release](https://github.com/dkettner/ticketing-system/releases/tag/v0.2.0).
 1. __CHANGE THE PASSWORDS__ in the downloaded compose file.
 1. Open a terminal and navigate to the file.
 1. Start the Ticketing System by running: `docker compose up -d`
