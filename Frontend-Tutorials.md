@@ -56,10 +56,17 @@
 >
 > <br>
 >
-> 3. On success you will log in and see your projects. In this screen you only see the 'Example Project' which gets created by default for new accounts.
+> 3a. On success you will log in and see your projects. In this screen you only see the 'Example Project' which gets created by default for new accounts.
 >
 > [[/images/logging-in-2a.png]]
 >
+> <br>
+>
+> 3b. If you made a mistake, error messages will apper.
+>
+> [[/images/logging-in-2b.png]]
+>
+> [[/images/logging-in-2c.png]]
 </details>
 
 <details>
