@@ -44,7 +44,22 @@
 <details>
 <summary>Logging in</summary>
 
-> hey
+> 1. On the 'Sign in' tab enter your email and password into the form fields.
+>
+> [[/images/logging-in-0.png]]
+>
+> <br>
+>
+> 2. Once you filled the form fields, click the 'Sign In' button.
+>
+> [[/images/logging-in-1.png]]
+>
+> <br>
+>
+> 3. On success you will log in and see your projects. In this screen you only see the 'Example Project' which gets created by default for new accounts.
+>
+> [[/images/logging-in-2a.png]]
+>
 </details>
 
 <details>
