@@ -13,6 +13,7 @@
 ###
 - [ ] building a CI/CD pipeline
 - [ ] reworking the event-driven approach (RabbitMQ?) to address race conditions
+- [ ] adding proper unit tests
 - [ ] **SCOPES** for adding organizational structures: grouping projects together, defining scope-wide properties
 - [ ] scope-wide labels for tickets and projects
 - [ ] scope-wide project-templates -> will change the way that projects / phases get created and handled in the backend
