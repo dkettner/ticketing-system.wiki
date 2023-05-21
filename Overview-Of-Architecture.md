@@ -1,10 +1,17 @@
+###
+## General
+###
+
 -es ist aufgeteilt in frontend, backend, database
 -weil frontend kann ausgetauscht werden, ist nur poc
 -backend war focus
 -database und das ist auch gekapselt, 
  da es über jpa + hibernate geht (also auch austauschbar)
 
-Tech stack
+###
+## Tech Stack
+###
+
 -frontend mit vue + composition api, 
 weil einstiegsfreundlich, alles eingebaut
 -naive ui als component library, wegen clean design 
