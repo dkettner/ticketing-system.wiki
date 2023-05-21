@@ -8,6 +8,8 @@
 -database und das ist auch gekapselt, 
  da es über jpa + hibernate geht (also auch austauschbar)
 
+<br>
+
 ###
 ## Tech Stack
 ###
