@@ -10,7 +10,7 @@ There are a number of reasons for separating the frontend from the backend like 
 - The frontend may even be exchanged for a new one at any time without touching the code of the backend.
 - There may be multiple frontends for different plattforms but the domain logic is handled by only one backend.
 - Also note that currently the main focus of this project is the backend. The provided frontend is a proof-of-concept and is in no way optimized, secure or professionally designed. So the frontend is essentially meant to be replaced.
-- Alternatives for integrating the UI in the backend code (like JSPs or Thymeleaf) would mean that the system could only be used with exactly the one poor UI provided. Changing the UI would require changing the backend.
+- Alternatives for integrating the UI in the backend code (like JSPs or Thymeleaf) would mean that the system could only be used with this one poorly written UI. Changing the UI would require changing the backend.
 
 <br>
 
