@@ -8,7 +8,6 @@
 - ### [[Getting Started]]
     - [Requirements ](getting-started#requirements)
     - [Quickstart Guide ](getting-started#quickstart-guide)
-    - [Customizing The Installation](getting-started#customizing-the-installation)
 - ### [[Backend]]
     - [API Specification ](backend#api-specification)
     - [Changing Permissions ](backend#changing-permissions)
