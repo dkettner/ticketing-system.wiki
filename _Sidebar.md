@@ -6,7 +6,7 @@
 
 ### [[Getting Started]]
 - ### [Requirements ](getting-started#requirements)
-- ### [Quickstart guide ](getting-started#installation)
+- ### [Quickstart guide   ](getting-started#installation)
 - ### [!! Customizing the installation](getting-started#customizing-the-installation)
 
 ***
