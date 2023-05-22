@@ -4,17 +4,17 @@
 
 ***
 
-### [[Getting Started]]
-- ### [Requirements ](getting-started#requirements)
-- ### [Quickstart guide ](getting-started#quickstart-guide)
-- ### [!! Customizing the installation](getting-started#customizing-the-installation)
+### Tutorials
 
-***
+- ### [[Getting Started]]
+    - [Requirements ](getting-started#requirements)
+    - [Quickstart guide ](getting-started#quickstart-guide)
+    - [!! Customizing the installation](getting-started#customizing-the-installation)
 
-### [[Frontend Tutorials]]
-- ### [Accounts ](frontend-tutorials#accounts)
-- ### [Projects ](frontend-tutorials#projects)
-- ### [Tickets ](frontend-tutorials#tickets)
+- ### [[Frontend Tutorials]]
+    - [Accounts ](frontend-tutorials#accounts)
+    - [Projects ](frontend-tutorials#projects)
+    - [Tickets ](frontend-tutorials#tickets)
 
 ***
 
