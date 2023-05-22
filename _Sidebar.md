@@ -29,11 +29,8 @@
 - ### [[Testing]]
 
 ***
-
-### [[Roadmap]]
-
-***
-
-### [[FAQ]]
+### Misc
+- ### [[Roadmap]]
+- ### [[FAQ]]
 
 <br>
