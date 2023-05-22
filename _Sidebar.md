@@ -20,9 +20,10 @@
 ***
 
 ### Architecture
-- ### [[Separation Of Concerns]]
-- ### [[Tech Stack]]
-- ### [[Backend API Specification]]
+- ### [[Overview]]
+    - [[Separation Of Concerns]]
+    - [[Tech Stack]]
+    - [[Backend API Specification]]
 
 ***
 
