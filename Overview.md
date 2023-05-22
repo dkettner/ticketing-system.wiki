@@ -43,14 +43,6 @@ There are a number of reasons for separating the frontend from the backend like 
 <br>
 
 ###
-## Data Model
-###
-
-[[/images/data-model.png]]
-
-<br>
-
-###
 ## Definitions
 ###
 
@@ -60,8 +52,17 @@ There are a number of reasons for separating the frontend from the backend like 
 | Ticket | Tickets are tasks that need to be taken care of. They may have additional information like due dates. |
 | Project | A project is an organizational structure to manage tickets that belong together. Tickets are shown on a kanban board. |
 | Phase | A phase is a column in the kanban board of the project. Tickets will always belong to a phase and may be moved around to a different phase to indicate the progress or state of the ticket. |
-| Invitation | Other users may be invited to join together in projects. After inviting a user, this user will receive an invitation that may be accepted or declined. |
+| Invitation | Other users may be invited to join together in projects. After inviting a user, this user will receive an invitation that may be accepted or declined. An invitation is represented by an unaccepted membership. |
 | Membership | If a user accepts an invitation, their membership gets set to ACCEPTED and they gain permission to access the project. |
 | Role | Within the context of a project, each user with a membership has a role indicating their status and permissions. |
 | Project Member | Project member is the role with the least permissions within a project. They may not invite other users or modify the project but they can still create, modify and assign tickets to themselves or others. |
 | Project Admin | Project admin is another role with more permissions than a project member. Admins may invite other users, change their role, revoke their membership, modify the phases of the project and also the project details. Admins may even delete a whole project. By default users get accepted project admin memberships for projects that they created. |
+| Notification | A notification is an automatically created message to the user about an event that is deemed of interest for them. This includes incoming project invitations and infos about assigend tickets. |
+
+<br>
+
+###
+## Data Model
+###
+
+[[/images/data-model.png]]
