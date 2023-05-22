@@ -1,12 +1,4 @@
 ###
-## Encryption
-###
-
-Currently there is no encrypted transmission of data. There is a [TLS Branch](https://github.com/dkettner/ticketing-system/tree/feat/tls_encryption) but it will still take some time. Please read about the related problems in the [[FAQ]]. TLDR: Getting valid CA-certificates for privatly hosted systems is difficult.
-
-<br>
-
-###
 ## Why Spring Security?
 ###
 
@@ -32,6 +24,14 @@ About the token: Most commonly it will be a JWT. It is a special kind of token w
 
 
 Also, using the OAuth2 protocol is the de facto best practise. Among other benefits, it allows to use external services like Google or Github to handle authentication and the creation of tokens. 
+
+<br>
+
+###
+## Encryption
+###
+
+Currently there is no encrypted transmission of data. There is a [TLS Branch](https://github.com/dkettner/ticketing-system/tree/feat/tls_encryption) but it will still take some time. Please read about the related problems in the [[FAQ]]. TLDR: Getting valid CA-certificates for privatly hosted systems is difficult.
 
 <br>
 
