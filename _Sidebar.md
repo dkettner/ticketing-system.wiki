@@ -29,6 +29,7 @@
 - ### [[Security]]
     - [Authentication ](security#authentication)
     - [Authorization ](security#authorization)
+    - [Encryption ](security#encryption)
 - ### [[Testing]]
 
 ***
