@@ -22,11 +22,7 @@
 ### Architecture
 - ### [[Separation Of Concerns]]
 - ### [[Tech Stack]]
-
-***
-
-### [[Backend]]
-- ### [API Specification ](backend#api-specification)
+- ### [[API Specification]]
 
 ***
 
