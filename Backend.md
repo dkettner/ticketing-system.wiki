@@ -9,8 +9,15 @@ Please check out the full API specification in a dynamic UI over at [Swagger](ht
 <br>
 
 ###
-## Customizing The Backend
+## Changing Permissions
 ###
 
-- changing permissions
-- adding roles
+changing permissions
+
+<br>
+
+###
+## Adding Roles
+###
+
+adding roles
