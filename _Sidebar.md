@@ -30,9 +30,10 @@
 - ### [[Domain Design Choices]]
 - ### [[The Event-Driven Modulith]]
 - ### [[Security]]
-    - [Authentication ](security#authentication)
-    - [Authorization ](security#authorization)
     - [Encryption ](security#encryption)
+    - [Why Spring Security? ](security#why-spring-security)
+    - [Securing a RESTful API ](security#securing-a-restful-api)
+    - [The Chosen Approach ](security#the-chosen-approach)
 - ### [[Testing]]
 
 ***
