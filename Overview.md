@@ -41,3 +41,9 @@ There are a number of reasons for separating the frontend from the backend like 
 - Ensuring compatibility with all platforms that are able to run docker containers. It does not matter if it is Linux, MacOS or Windows.
 
 <br>
+
+###
+## Data Model
+###
+
+[[/images/data-model.png]]
