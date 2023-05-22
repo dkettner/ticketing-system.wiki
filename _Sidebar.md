@@ -11,7 +11,8 @@
     - [Customizing The Installation](getting-started#customizing-the-installation)
 - ### [[Backend]]
     - [API Specification ](backend#api-specification)
-    - [Customizing The Backend ](backend#customizing-the-backend)
+    - [Changing Permissions ](backend#changing-permissions)
+    - [Adding Roles ](backend#adding-roles)
 - ### [[Frontend]]
     - [Accounts ](frontend#accounts)
     - [Projects ](frontend#projects)
