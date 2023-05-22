@@ -11,7 +11,7 @@
 - ### [[Backend]]
     - [API Specification ](backend#api-specification)
     - [Changing Permissions ](backend#changing-permissions)
-    - [Adding Roles ](backend#adding-membership-roles)
+    - [Adding Membership Roles ](backend#adding-membership-roles)
     - [Adding Authorities Unrelated To Memberships ](backend#adding-authorities-unrelated-to-memberships)
 - ### [[Frontend]]
     - [Accounts ](frontend#accounts)
