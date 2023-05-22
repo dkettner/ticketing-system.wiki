@@ -123,7 +123,7 @@ private List<GrantedAuthority> getAllUserAuthoritiesByUserId(UUID id) {
 
 As you can see, the user domain service generates another authority: 'ROLE_USER_XXXXXXX' with the UUID of the user at the end. This is for cases when the permission to access a resource has nothing to do with memberships and projects. For example a user has to have this authority to delete their own account.
 
-This is just an example but there could be multiple cases where you would want to add additional authorities for users. You would have to add another source that either implements the __GrantedAuthority__-Interface or the __SimpleGrantedAuthority__-Interface to this method.
+This is just an example but there could be multiple cases where you would want to add additional authorities for users. You would have to add another source that either implements the _GrantedAuthority_-Interface or the _SimpleGrantedAuthority_-Interface to this method.
 
 Note that future iterations will get rid of this dependency between User and Membership as it is clearly a bad smell.
 
