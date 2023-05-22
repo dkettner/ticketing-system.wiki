@@ -12,7 +12,6 @@
 ***
 
 ### [[Frontend Tutorials]]
-- ### [Definitions ](frontend-tutorials#definitions)
 - ### [Accounts ](frontend-tutorials#accounts)
 - ### [Projects ](frontend-tutorials#projects)
 - ### [Tickets ](frontend-tutorials#tickets)
@@ -24,6 +23,7 @@
     - [Separation Of Concerns ](overview#separation-of-concerns)
     - [Tech Stack ](overview#tech-stack)
     - [Data Model ](overview#data-model)
+    - [Definitions ](overview#definitions)
 - ### [[Backend API Specification]]
 
 ***
