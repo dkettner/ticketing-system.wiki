@@ -22,7 +22,7 @@ There are a number of reasons for separating the frontend from the backend like 
 - Arbitrary choice.
 - Easily exchangebale for other relational databases like [MariaDB](https://mariadb.org/) or [Oracle](https://www.oracle.com/) because the backend uses an ORM framework for tables, queries etc.
 
-**Backend:**  [Java](https://www.java.com/de/) + [Spring Boot](https://spring.io/projects/spring-boot) (with embedded [Tomcat](https://tomcat.apache.org/) web server)
+**Backend:**  [Spring Boot](https://spring.io/projects/spring-boot) (with embedded [Tomcat](https://tomcat.apache.org/) web server)
 - Spring Core provides useful technologies like dependency injection, events, logging, SpEL, ...
 - Spring Data JPA simplifies the communication with the database by using ORM.
 - Spring Web MVC for building a RESTful service by handling incoming requests in a comfortable way.
