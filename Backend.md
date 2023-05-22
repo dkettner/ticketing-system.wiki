@@ -53,6 +53,8 @@ In theory it is possible to build a complex condition with multiple checks compl
 ## Adding Membership Roles
 ###
 
+Please read about how permissions work in the dedicated section about [authorization](security#authorization).
+
 Depending on your use case you may need additional roles to differentiate more between users. This allows for more flexible conditions in the @PreAuthorize annotions (see above). 
 
 To add a new role with the identifier 'LEAD', just modify the Role enum in the membership directory: /membership/domain/Role.java
@@ -85,6 +87,8 @@ To learn more about this keep on reading.
 ###
 ## Adding Authorities Unrelated To Memberships
 ###
+
+Please read about how permissions work in the dedicated section about [authorization](security#authorization).
 
 First you need to understand how memberships generate authorities:
 
