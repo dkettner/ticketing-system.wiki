@@ -57,7 +57,7 @@ Please read about how permissions work in the dedicated section about [authoriza
 
 Depending on your use case you may need additional roles to differentiate more between users. This allows for more flexible conditions in the @PreAuthorize annotions (see above). 
 
-To add a new role with the identifier 'LEAD', just modify the Role enum in the membership directory: /membership/domain/Role.java
+To add a new role with the identifier 'LEAD', just modify the Role enum (/membership/domain/Role.java).
 
 Before:
 
