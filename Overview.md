@@ -65,6 +65,13 @@ There are a number of reasons for separating the frontend from the backend like 
 ## Data Model (Vertical View)
 ###
 
+This data model gives an overview of the attributes of the aggregates and how they are connected to each other.
+Each rectangle represents an aggregate in the Ticketing System (apart from 'Email Adress' which is a value object). 
+
+A more detailed discussion about implemented business rules and domain related design choices may be found in [[this section]].
+
+<br>
+
 [[/images/data-model.png]]
 
 <br>
