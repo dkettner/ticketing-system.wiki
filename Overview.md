@@ -73,6 +73,21 @@ There are a number of reasons for separating the frontend from the backend like 
 ## Layers (Horizontal View)
 ###
 
+The layered architecture is inspired by domain driven design principles. Below you will find the indivdual tasks of each service. 
+- **Frontend:** Client-specific representation of the domain. To interact with the backend it sends HTTP requests to the controllers.
+- **Controller:** Receives HTTP requests, reads/maps necessary data from the path and body to DTOs and delegates the task with the necessary data to the application service. 
+
+    The return of the application service gets mapped to an HTTP response and the controller answers the client. Depending on the type of request, the body of the response might contain data.
+- **Application Service:** Checks if the user is [authorized](security#authorization) (might trigger an exception with an annotated status code) and maps the received DTO to an actual domain entity (if applicable). But it does not contain any domain logic. Instead it delegates the actual task or query to the domain service. 
+
+    Depending on the type of request it will map the return value (maybe an entity) to a dedicated response DTO which gets returned to the controller.
+- **Domain Service:** Handles domain logic. This might involve quering the repository for existing entities or creating/patching/deleting entities. It will also make sure to keep track of invariants and other domain-specific rules which cannot be implemented by single entities. 
+
+    The result of the operation gets returned to the application service. Note that the domain service does not need to concern with permissions, DTOs, HTTP requests or other. 
+
+    Another important part is the handling of incoming events and the publishment of its own events (for example the ProjectCreatedEvent). Please refer to the dedicated [[event section]] in this wiki to learn more about this.
+- **Repository:** Manages entities. It might trigger changes in the database upon a succesful return.
+
 [[/images/layers.png]]
 
 <br>
