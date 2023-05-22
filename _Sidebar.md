@@ -4,7 +4,7 @@
 
 ***
 
-## Tutorials
+### Tutorials
 - ### [[Getting Started]]
     - [Requirements ](getting-started#requirements)
     - [Quickstart guide ](getting-started#quickstart-guide)
@@ -17,7 +17,7 @@
 
 ***
 
-## Architecture
+### Architecture
 - ### [[Overview]]
     - [Separation Of Concerns ](overview#separation-of-concerns)
     - [Tech Stack ](overview#tech-stack)
