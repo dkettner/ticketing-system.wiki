@@ -22,7 +22,7 @@
 ### Architecture
 - ### [[Separation Of Concerns]]
 - ### [[Tech Stack]]
-- ### [[Backendd API Specification]]
+- ### [[Backend API Specification]]
 
 ***
 
