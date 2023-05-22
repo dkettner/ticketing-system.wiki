@@ -19,11 +19,3 @@
 1. After a few seconds the Ticketing System will be reachable in your browser: http://localhost:10000
 
 <br>
-
-###
-## Customizing The Installation
-###
-
-- changing the ports
-- changing passwords
-- make it accessible in the local network
