@@ -20,7 +20,7 @@
 ***
 
 ### Architecture
-- ### [[Separation of backend and frontend]]
+- ### [[Separation Of Concerns]]
 - ### [[Tech Stack]]
 
 ***
