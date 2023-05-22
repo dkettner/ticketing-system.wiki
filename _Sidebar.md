@@ -21,9 +21,10 @@
 
 ### Architecture
 - ### [[Overview]]
-    - [[Separation Of Concerns]]
-    - [[Tech Stack]]
-    - [[Backend API Specification]]
+    - [Separation Of Concerns ](overview#separation-of-concerns)
+    - [Tech Stack ](overview#tech-stack)
+    - [Data Model ](overview#data-model)
+- ### [[Backend API Specification]]
 
 ***
 
