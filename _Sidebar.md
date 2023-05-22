@@ -25,7 +25,6 @@
     - [Tech Stack ](overview#tech-stack)
     - [Definitions ](overview#definitions)
     - [Data Model (Vertical View) ](overview#data-model)
-- ### [[Backend API Specification]]
 - ### [[Security]]
 - ### [[Testing]]
 
