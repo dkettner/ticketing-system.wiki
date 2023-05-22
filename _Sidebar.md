@@ -21,7 +21,7 @@
 
 ### [[Overview Of Architecture]]
 - ### [General](overview-of-architecture#general)
-- ### [Tech Stack](https://github.com/dkettner/ticketing-system/wiki/overview-of-architecture#tech-stack)
+- ### [Tech Stack](overview-of-architecture#tech-stack)
 
 ***
 
