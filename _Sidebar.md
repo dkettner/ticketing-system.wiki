@@ -25,7 +25,10 @@
     - [Tech Stack ](overview#tech-stack)
     - [Definitions ](overview#definitions)
     - [Data Model (Vertical View) ](overview#data-model)
+- ### [[The Event-Driven Modulith]]
 - ### [[Security]]
+    - [Authentication ](security#authentication)
+    - [Authorization ](security#authorization)
 - ### [[Testing]]
 
 ***
