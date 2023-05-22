@@ -1,4 +1,12 @@
 ###
+## Encryption
+###
+
+Currently there is no encrypted transmission of data. There is a [TLS Branch](https://github.com/dkettner/ticketing-system/tree/feat/tls_encryption) but it will still take some time. Please read about the related problems in the [[FAQ]]. TLDR: Getting valid CA-certificates for privatly hosted systems is difficult.
+
+<br>
+
+###
 ## Why Spring Security?
 ###
 
@@ -41,13 +49,5 @@ Instead the Ticketing System uses a different but still widely used approach: Se
 Also, the Ticketing System does not use OAuth2 because another security measure is that the system is meant to be hosted on a private machine in a local network (reducing most security risks). So no public hosting and no dependency on external services is allowed. 
 
 Future iterations will aim to be secure enough to get hosted publicly. These will use all the security measures which cannot be used right now: TLS encryption, secure cookies instead of bearer tokens and OAuth2.
-
-<br>
-
-###
-## Encryption
-###
-
-Currently there is no encrypted transmission of data. There is a [TLS Branch](https://github.com/dkettner/ticketing-system/tree/feat/tls_encryption) but it will still take some time. Please read about the related problems in the [[FAQ]].
 
 <br>
