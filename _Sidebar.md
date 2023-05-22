@@ -11,9 +11,9 @@
     - [!! Customizing The Installation](getting-started#customizing-the-installation)
 
 - ### [[Frontend]]
-    - [Accounts ](frontend-tutorials#accounts)
-    - [Projects ](frontend-tutorials#projects)
-    - [Tickets ](frontend-tutorials#tickets)
+    - [Accounts ](frontend#accounts)
+    - [Projects ](frontend#projects)
+    - [Tickets ](frontend#tickets)
 
 ***
 
