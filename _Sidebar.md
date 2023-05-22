@@ -7,8 +7,8 @@
 ### Tutorials
 - ### [[Getting Started]]
     - [Requirements ](getting-started#requirements)
-    - [Quickstart guide ](getting-started#quickstart-guide)
-    - [!! Customizing the installation](getting-started#customizing-the-installation)
+    - [Quickstart Guide ](getting-started#quickstart-guide)
+    - [!! Customizing The Installation](getting-started#customizing-the-installation)
 
 - ### [[Frontend Tutorials]]
     - [Accounts ](frontend-tutorials#accounts)
