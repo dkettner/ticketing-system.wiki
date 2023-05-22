@@ -12,7 +12,7 @@
 | Membership | If a user accepts an invitation, their membership gets set to ACCEPTED and they gain permission to access the project. |
 | Role | Within the context of a project, each user with a membership has a role indicating their status and permissions. |
 | Project Member | Project member is the role with the least permissions within a project. They may not invite other users or modify the project but they can still create, modify and assign tickets to themselves or others. |
-| Project Admin | Project admin is another role with more permissions than a project member. Admins may invite other users, change their role, revoke their membership, modify the phases of the project and also the project details. Admins may even delete a whole project. By default a user get accepted project admin memberships for projects that they created. |
+| Project Admin | Project admin is another role with more permissions than a project member. Admins may invite other users, change their role, revoke their membership, modify the phases of the project and also the project details. Admins may even delete a whole project. By default users get accepted project admin memberships for projects that they created. |
 
 <br>
 
