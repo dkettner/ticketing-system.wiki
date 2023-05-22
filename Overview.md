@@ -88,6 +88,8 @@ The layered architecture is inspired by domain driven design principles. Below y
     Another important part is the handling of incoming events and the publishment of its own events (for example the ProjectCreatedEvent). Please refer to the dedicated [[event section]] in this wiki to learn more about this.
 - **Repository:** Manages entities. It might trigger changes in the database upon a succesful return.
 
+<br>
+
 [[/images/layers.png]]
 
 <br>
