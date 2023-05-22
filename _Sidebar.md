@@ -20,8 +20,8 @@
 ***
 
 ### Architecture
-- ### [General ](overview-of-architecture#general)
-- ### [Tech Stack ](overview-of-architecture#tech-stack)
+- ### [[Separation of backend and frontend]]
+- ### [[Tech Stack]]
 
 ***
 
