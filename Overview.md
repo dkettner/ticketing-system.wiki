@@ -56,7 +56,7 @@ There are a number of reasons for separating the frontend from the backend like 
 
 | Name                     | Meaning |
 |--------------------------|---------|
-| User | A person that has an account on the Ticketing System to log into. |
+| User | The digital representation of a person that has signed up for an account on the Ticketing System. |
 | Ticket | Tickets are tasks that need to be taken care of. They may have additional information like due dates. |
 | Project | A project is an organizational structure to manage tickets that belong together. Tickets are shown on a kanban board. |
 | Phase | A phase is a column in the kanban board of the project. Tickets will always belong to a phase and may be moved around to a different phase to indicate the progress or state of the ticket. |
