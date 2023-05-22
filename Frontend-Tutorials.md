@@ -4,17 +4,15 @@
 
 | Name                     | Meaning |
 |--------------------------|---------|
-| User                     | A person that has an account on the Ticketing system to log into. |
-| Ticket                   | Tickets are tasks that need to be taken care of. They may have additional information like due dates. |
-| Project                  | A project is an organisational structure to manage tickets that belong together. These tickets are shown on a kanban board. |
-| Invitation               | sss |
-| Membership               | sss |
-| Role                     | sss |
-| Project Member           | sss |
-| Project Admin            | sss |
-
-| Assignee                 | sss |
-| Phase                    | A phase is a column in the kanban board of the project. Tickets will always belong to a phase and may be moved around to a different phase to indicate the progress or state of the ticket. |
+| User | A person that has an account on the Ticketing System to log into. |
+| Ticket | Tickets are tasks that need to be taken care of. They may have additional information like due dates. |
+| Project | A project is an organizational structure to manage tickets that belong together. Tickets are shown on a kanban board. |
+| Phase | A phase is a column in the kanban board of the project. Tickets will always belong to a phase and may be moved around to a different phase to indicate the progress or state of the ticket. |
+| Invitation | Other users may be invited to join together in projects. After inviting a user, this user will receive an invitation that may be accepted or declined. |
+| Membership | If a user accepts an invitation, their membership gets set to ACCEPTED and they gain permission to access the project. |
+| Role | Within the context of a project, each user with a membership has a role indicating their status and permissions. |
+| Project Member | Project member is the role with the least permissions within a project. They may not invite other users or modify the project but they can still create, modify and assign tickets to themselves or others. |
+| Project Admin | Project admin is another role with more permissions than a project member. Admins may invite other users, change their role, revoke their membership, modify the phases of the project and also the project details. Admins may even delete a whole project. By default a user get accepted project admin memberships for projects that they created. |
 
 <br>
 
