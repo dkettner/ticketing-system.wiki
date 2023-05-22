@@ -5,17 +5,17 @@
 ***
 
 ### [[Getting Started]]
-- ### [Requirements](Getting-started#requirements)
-- ### [Quickstart guide](Getting-started#installation)
-- ### [!! Customizing the installation](Getting-started#customizing-the-installation)
+- ### [Requirements](getting-started#requirements)
+- ### [Quickstart guide](getting-started#installation)
+- ### [!! Customizing the installation](getting-started#customizing-the-installation)
 
 ***
 
 ### [[Frontend Tutorials]]
-- ### [!! Definitions](Frontend-Tutorials#Definitions)
-- ### [!! Accounts](Frontend-Tutorials#Accounts)
-- ### [!! Projects](Frontend-Tutorials#Project)
-- ### [!! Tickets](Frontend-Tutorials#Ticket)
+- ### [!! Definitions](frontend-tutorials#definitions)
+- ### [!! Accounts](frontend-tutorials#accounts)
+- ### [!! Projects](frontend-tutorials#project)
+- ### [!! Tickets](frontend-tutorials#ticket)
 
 ***
 
@@ -26,7 +26,7 @@
 ***
 
 ### [[Backend]]
-- ### [API Specification](Backend#Api-specification)
+- ### [API Specification](backend#Api-specification)
 
 ***
 
