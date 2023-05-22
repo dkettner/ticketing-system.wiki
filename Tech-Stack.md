@@ -1,7 +1,3 @@
-###
-## Tech Stack
-###
-
 **Database:**  [Postgres](https://www.postgresql.org/)
 - Arbitrary choice.
 - Easily exchangebale for other relational databases like [MariaDB](https://mariadb.org/) or [Oracle](https://www.oracle.com/) because the backend uses an ORM framework for tables, queries etc.
