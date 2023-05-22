@@ -62,7 +62,7 @@ There are a number of reasons for separating the frontend from the backend like 
 <br>
 
 ###
-## Data Model
+## Data Model (Vertical View)
 ###
 
 [[/images/data-model.png]]
