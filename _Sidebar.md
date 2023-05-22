@@ -22,7 +22,7 @@
     - [Separation Of Concerns ](overview#separation-of-concerns)
     - [Tech Stack ](overview#tech-stack)
     - [Definitions ](overview#definitions)
-    - [Data Model ](overview#data-model)
+    - [Data Model (Vertical View) ](overview#data-model)
 - ### [[Backend API Specification]]
 
 ***
