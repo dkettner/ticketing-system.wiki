@@ -25,6 +25,7 @@
     - [Tech Stack ](overview#tech-stack)
     - [Definitions ](overview#definitions)
     - [Data Model (Vertical View) ](overview#data-model-vertical-view)
+    - [Layers (Horizontal View) ](overview#layers-horizontal-view)
 - ### [[Domain]]
 - ### [[The Event-Driven Modulith]]
 - ### [[Security]]
