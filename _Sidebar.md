@@ -20,8 +20,8 @@
 ***
 
 ### [[Overview Of Architecture]]
-- ### [General](overview-of-architecture#general)
-- ### [Tech Stack](overview-of-architecture#tech-stack)
+- ### [dGeneral](overview-of-architecture#general)
+- ### [dTech Stack](overview-of-architecture#tech-stack)
 
 ***
 
