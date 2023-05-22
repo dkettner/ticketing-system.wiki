@@ -73,5 +73,6 @@ There are a number of reasons for separating the frontend from the backend like 
 ## Layers (Horizontal View)
 ###
 
+[[/images/layers.png]]
 
 <br>
