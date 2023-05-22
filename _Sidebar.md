@@ -10,7 +10,7 @@
     - [Quickstart Guide ](getting-started#quickstart-guide)
     - [!! Customizing The Installation](getting-started#customizing-the-installation)
 
-- ### [[Frontend Tutorials]]
+- ### [[Frontend]]
     - [Accounts ](frontend-tutorials#accounts)
     - [Projects ](frontend-tutorials#projects)
     - [Tickets ](frontend-tutorials#tickets)
