@@ -22,8 +22,8 @@
 - ### [[Overview]]
     - [Separation Of Concerns ](overview#separation-of-concerns)
     - [Tech Stack ](overview#tech-stack)
-    - [Data Model ](overview#data-model)
     - [Definitions ](overview#definitions)
+    - [Data Model ](overview#data-model)
 - ### [[Backend API Specification]]
 
 ***
