@@ -26,7 +26,7 @@
     - [Definitions ](overview#definitions)
     - [Data Model (Vertical View) ](overview#data-model-vertical-view)
     - [Layers (Horizontal View) ](overview#layers-horizontal-view)
-- ### [[Domain]]
+- ### [[Domain Design Choices]]
 - ### [[The Event-Driven Modulith]]
 - ### [[Security]]
     - [Authentication ](security#authentication)
