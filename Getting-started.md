@@ -9,7 +9,7 @@
 <br>
 
 ###
-## Quickstart guide
+## Quickstart Guide
 ###
 
 1. Download *docker-compose.yaml* from the [latest release](https://github.com/dkettner/ticketing-system/releases/tag/v0.2.0).
@@ -21,7 +21,7 @@
 <br>
 
 ###
-## Customizing the installation
+## Customizing The Installation
 ###
 
 - changing the ports
