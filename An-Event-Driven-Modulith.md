@@ -87,7 +87,7 @@ Of course the phase domain service has to also consume other events like the Tic
 
 ### 2. Example: Creating an accepted membership for a user on project creation.
 
-After a project has been posted, a new membership also has to be created in order for the user to [have permission](security#implementing-authorization) to access the new project.
+After a project has been posted, a new membership also needs to be created in order for the user to [have permission](security#implementing-authorization) to access the new project.
 
 On project creation the project domain service publishes the ProjectCreatedEvent ...
 ```
