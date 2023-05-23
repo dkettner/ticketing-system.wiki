@@ -31,7 +31,7 @@ Also, using the OAuth2 protocol is the de facto best practise. Among other benef
 ## Encryption
 ###
 
-Currently there is no encrypted transmission of data. There is a [TLS Branch](https://github.com/dkettner/ticketing-system/tree/feat/tls_encryption) but it will still take some time. Please read about the related problems in the [[FAQ]]. TLDR: Getting valid CA-certificates for privatly hosted systems is difficult.
+Currently there is no encrypted transmission of data. There is a [TLS Branch](https://github.com/dkettner/ticketing-system/tree/feat/tls_encryption) but it will still take some time. Please read about the related problems in the [[FAQ]]. TLDR: Getting valid CA-certificates for privately hosted systems is difficult.
 
 <br>
 
