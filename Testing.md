@@ -72,6 +72,24 @@ public class EventCatcher {
 ```
 (/tests/java/blob/util/EventCatcher.java)
 
+Here is an example of how to use the EventCatcher. First it gets started by calling catchEventOfType(). 
+```
+// Start catching.
+eventCatcher.catchEventOfType(MembershipAcceptedEvent.class);
+
+// Mocking an event.
+MembershipAcceptedEvent event1 = new MembershipAcceptedEvent(UUID.randomUUID(), UUID.randomUUID(), UUID.randomUUID());
+eventPublisher.publishEvent(event1);
+
+// Pausing at this point for at most 10 seconds, otherwise an exception gets thrown. 
+// If the event got caught before reaching this point, it will return immediately.
+await().until(eventCatcher::hasCaughtEvent);
+
+// Getting the event from the event catcher. A cast is needed.
+MembershipAcceptedEvent membershipAcceptedEvent = (MembershipAcceptedEvent) eventCatcher.getEvent();
+```
+
+
 <br>
 
 ###
