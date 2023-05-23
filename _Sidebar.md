@@ -34,7 +34,7 @@
     - [Securing a RESTful API ](security#securing-a-restful-api)
     - [Encryption ](security#encryption)
     - [The Chosen Approach ](security#the-chosen-approach)
-    - [Authorization In The Ticketing System ](security-authorization-in-the-ticketing-system)
+    - [Authorization In The Ticketing System ](security#authorization-in-the-ticketing-system)
 - ### [[Testing]]
 
 ***
