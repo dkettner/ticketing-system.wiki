@@ -109,7 +109,7 @@ This is why the Ticketing System tries to keep it simple by sticking to the foll
 
 1. Only use _hasAuthority_ or _hasAnyAuthority_.
 2. Get the needed IDs by accessing the parameters of the method or make exactly one call to a service. This may require writing new methods in the service. Complex queries should not be written inside conditions (although it would be possible).
-3. The called methods may only read data. Avoid methods that may modify data before the all required permissions have been checked.
+3. The called methods may only read data. Avoid methods that may modify data before all required permissions have been checked.
 4. The service that gets called has to be part of the aggregate. In the second example the ticket domain service gets called and not the service of another aggregate. This also means that each aggregate should collect the needed data to perform its own security checks. Check out the [events section](the-event-driven-modulith) to find out more about this.
 
 <br>
