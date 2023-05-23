@@ -53,7 +53,7 @@ Future iterations will aim to be secure enough to get hosted publicly. These wil
 <br>
 
 ###
-## Authorization In the Ticketing System
+## Authorization In The Ticketing System
 ###
 
 When the Ticketing System backend receives a request to a protected endpoint, it validates the token and on success it will collect all authorities of the user who is specified in the email-claim of the JWT. These authorities are accessable during the transaction and can be used to check if the user has the necessary permissions. This happens on every incoming request and also ensures that the authorities are always up-to-date, even if a new authority gets added after the user received their JWT.
