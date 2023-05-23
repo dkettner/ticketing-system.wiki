@@ -23,14 +23,28 @@ These dependencies became even more obvious once [authorization](security#implem
 ## The Solution ... ?
 ###
 
-By introducing events it was possible to decouple the aggregates a bit. 
+By introducing events, it was possible to decouple the aggregates a bit. 
 Each change(create/patch/delete) to an entity of an aggregate now triggers an event which may be consumed by other aggregates. If these aggregates are interested in that change, they may store the aspect of that data that is useful to them or even perform other changes within their own boundaries.
 
 This means that the above mentioned checks may now be performed by the aggregates themselves instead of relying on others because they already consumed all the information they need.
 
+<br>
+
 An example:
 
+After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
+```
+eventPublisher
+    .publishEvent(
+        new TicketCreatedEvent(
+                initializedTicket.getId(), 
+                initializedTicket.getProjectId(), 
+                postingUserId
+        )
+     );
+```
 
 
 But it fundamentally changed the way the Ticketing System works and it also introduces other problems in the form of race conditions.
 The chosen way to decouple 
+
