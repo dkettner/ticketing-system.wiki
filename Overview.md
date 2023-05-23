@@ -87,7 +87,7 @@ Below you will find the indivdual tasks of each service.
 - **Controller:** Receives HTTP requests, reads/maps necessary data from the path and body to DTOs and delegates the task with the necessary data to the application service. 
 
     The return of the application service gets mapped to an HTTP response and the controller answers the client. Depending on the type of request, the body of the response might contain data.
-- **Application Service:** Checks if the user is [authorized](security#authorization) (might trigger an exception with an annotated status code) and maps the received DTO to an actual domain entity (if applicable). But it does not contain any domain logic. Instead it delegates the actual task or query to the domain service. 
+- **Application Service:** Checks if the user is [authorized](security#implementing-authorization) (might trigger an exception with an annotated status code) and maps the received DTO to an actual domain entity (if applicable). But it does not contain any domain logic. Instead it delegates the actual task or query to the domain service. 
 
     Depending on the type of request it will map the return value (maybe an entity) to a dedicated response DTO which gets returned to the controller.
 - **Domain Service:** Handles domain logic. This might involve quering the repository for existing entities or creating/patching/deleting entities. It will also make sure to keep track of invariants and other domain-specific rules which cannot be implemented by single entities. 
