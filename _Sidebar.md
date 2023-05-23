@@ -35,7 +35,7 @@
     - [Phase ](the-domain#phase)
     - [Ticket ](the-domain#ticket)
     - [Notification ](the-domain#notification)
-- ### [[The Event-Driven Modulith]]
+- ### [[An Event-Driven Modulith]]
 - ### [[Security]]
     - [Why Spring Security? ](security#why-spring-security)
     - [Securing a RESTful API ](security#securing-a-restful-api)
