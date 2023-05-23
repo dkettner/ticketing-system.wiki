@@ -1,5 +1,5 @@
 ###
-## Thoughts, Goals, Genereal Information
+## Goals
 ###
 
 The initial goal of this project was to build an open-source ticketing system that may be hosted locally for personal use without external dependencys. The focus would be on developing a backend with a RESTful API. Still, in order to actually use this system it would need to have a proof-of-concept frontend. Read more about the reasons for separating the backend and the frontend [here](overview#separation-of-concerns).
