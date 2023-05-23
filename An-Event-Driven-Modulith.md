@@ -28,6 +28,8 @@ Each change(create/patch/delete) to an entity of an aggregate now triggers an ev
 
 This means that the above mentioned checks may now be performed by the aggregates themselves instead of relying on others because they already consumed all the information they need. Also the aggregates do not need to inform other aggregates directly about changes to its entities. They just publish an event and do not need to care what others might do with this information.
 
+Hopefully the following examples will help to illustrate the above mentioned points.
+
 <br>
 
 ###
