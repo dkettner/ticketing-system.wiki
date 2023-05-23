@@ -20,3 +20,18 @@ Now we will get to the actual testing strategy. Each test has the same structure
 3. Checking if the input triggered the expcted changes in the database because we actually do care about what happened on the island.
 
 <br>
+
+###
+## Examples
+###
+
+The following two examples will illustrate how above mentioned strategy got implemented. 
+
+### 1. Example: Incoming HTTP request.
+
+<br>
+
+### 2. Example: Incoming Event.
+
+<br>
+ 
