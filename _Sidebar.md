@@ -25,16 +25,16 @@
     - [Separation Of Concerns ](overview#separation-of-concerns)
     - [Tech Stack ](overview#tech-stack)
     - [Layers (Horizontal View) ](overview#layers-horizontal-view)
-- ### [[Domain Design Choices]]
-    - [Goals ](domain-design-choices#goals)
-    - [Definitions ](domain-design-choices#definitions)
-    - [Data Model ](domain-design-choices#data-model)
-    - [User ](domain-design-choices#user)
-    - [Project ](domain-design-choices#project)
-    - [Membership ](domain-design-choices#membership)
-    - [Phase ](domain-design-choices#phase)
-    - [Ticket ](domain-design-choices#ticket)
-    - [Notification ](domain-design-choices#notification)
+- ### [[The Domain]]
+    - [Goals ](the-domain#goals)
+    - [Definitions ](the-domain#definitions)
+    - [Data Model ](the-domain#data-model)
+    - [User ](the-domain#user)
+    - [Project ](the-domain#project)
+    - [Membership ](the-domain#membership)
+    - [Phase ](the-domain#phase)
+    - [Ticket ](the-domain#ticket)
+    - [Notification ](the-domain#notification)
 - ### [[The Event-Driven Modulith]]
 - ### [[Security]]
     - [Why Spring Security? ](security#why-spring-security)
