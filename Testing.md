@@ -2,7 +2,7 @@
 ## Testing Philosophy
 ###
 
-Due to the complexity of event-driven software testing is not straightforward and strategy is needed. 
+Due to the complexity of event-driven software testing is not straightforward and a strategy is needed. 
 
 To test the interaction of multiple software components (which will mostly be the case when testing events) integration tests are needed. Adding unit tests would have been the most thorough approach but it would also have taken a lot more time. Eventually unit tests will also get added but for now there will only be integration tests.
 
