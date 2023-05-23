@@ -30,7 +30,7 @@ public void patchProjectById(UUID id, ProjectPatchDto projectPatchDto) {
 }
 ```
 
-To also enable regular project members to patch a project, we will first change the _hasAuthority_-directive to its plural counterpart _hasAnyAuthority_. Then we will add 'ROLE_PROJECT_MEMBER_XXXXXX' to the list of possible authorities. This should look like this:
+To also enable regular project members to patch a project, we will first change the _hasAuthority_-directive to its plural counterpart _hasAnyAuthority_. Then we add 'ROLE_PROJECT_MEMBER_XXXXXX' to the list of possible authorities. This should look like this:
 
 ```
 @PreAuthorize("hasAnyAuthority(" +
