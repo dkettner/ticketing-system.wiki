@@ -32,7 +32,7 @@ This means that the above mentioned checks may now be performed by the aggregate
 
 A few examples:
 
--> Checking if a phase is empty.
+-> Checking if a phase is empty before deletion.
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
     
@@ -62,7 +62,27 @@ public void handleTicketCreatedEvent(TicketCreatedEvent ticketCreatedEvent) {
 ```
 (/phase/domain/PhaseDomainService.java)
 
-Of course the phase domain service has to also consume other events like the TickePhaseUpdatedEvent and the TicketDeletedEvent.
+Of course the phase domain service has to also consume other events like the TickePhaseUpdatedEvent and the TicketDeletedEvent to stay updated. 
+
+Now the phase domain service may perform the check itself without relying on the ticket domain service because it already has the data it needs:
+```
+public void deleteById(UUID id) throws NoPhaseFoundException, LastPhaseException {
+    Phase phase = this.getPhaseById(id);
+    if (phase.isFirst() && phase.isLast()) {
+        throw new LastPhaseException(
+                "The phase with id: " + phase.getId() +
+                " is already the last phase of the project with id: " + phase.getProjectId() +
+                " and cannot be deleted."
+        );
+    }
+    if (phase.getTicketCount() != 0) {
+        throw new PhaseIsNotEmptyException("phase with id: \"" + id + "\" is not empty and can not be deleted");
+    }
+
+    ...
+
+}
+```
 
 -> Creating an accepted membership for a user on project creation
 
