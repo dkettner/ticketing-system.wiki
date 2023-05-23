@@ -20,7 +20,7 @@ The following features were mentioned by most domain experts:
 - Getting notifications if you got assigned to a ticket.
 - A dedicated Tickets View to keep track of all tickets, regardless of their project.
 
-To address all these needs, multiple iterations were needed and it is still a work in progress. The following [definitions](#definitions) and the [data model](#data-model) are the current result of this research. 
+To address all these needs, multiple iterations were needed and it is still a work in progress. The following [definitions](#definitions) and the [data model](#data-model) are the current result of this research. Below you will also find more details about specific design choices regarding each aggregate.
 
 <br>
 
@@ -89,6 +89,8 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ###
 ## Phase
 ###
+
+- To indicate the state or progress of a ticket
 
 <br>
 
