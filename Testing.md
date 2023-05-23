@@ -150,7 +150,34 @@ public void postProjectTest() throws Exception {
 
 ### 2. Example: Incoming Event.
 
+```
+@Test
+public void consumeUserCreatedEventTest() throws Exception {
+    // starting the EventCatcher
+    eventCatcher.catchEventOfType(DefaultProjectCreatedEvent.class);
 
+    // Mocking an incoming event.
+    UUID mockUserId = UUID.randomUUID();
+    String mockUserName = "Stefan Stephens";
+    EmailAddress mockEmailAddress = EmailAddress.fromString("Stef.steph@timeless.de");    
+    eventPublisher.publishEvent(
+            new UserCreatedEvent(
+                    mockUserId,
+                    mockUserName,
+                    mockEmailAddress
+            )
+    );
+
+    // testing the outgoing event -> DefaultProjectCreatedEvent
+    await().until(eventCatcher::hasCaughtEvent);
+    DefaultProjectCreatedEvent defaultProjectCreatedEvent = (DefaultProjectCreatedEvent) eventCatcher.getEvent();
+    assertEquals(mockUserId, defaultProjectCreatedEvent.getUserId());
+
+    // testing the changes in the database -> has the project actually been created (throws an exception otherwise)
+    Project defaultProject = projectDomainService.getProjectById(defaultProjectCreatedEvent.getProjectId());
+}
+```
+(/tests/java/blob/project/ProjectControllerTests.java)
 
 <br>
  
