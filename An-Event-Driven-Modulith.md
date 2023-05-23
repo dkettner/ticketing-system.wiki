@@ -54,10 +54,7 @@ Then the phase domain service consumes that event and updates its own data. In t
 @EventListener
 public void handleTicketCreatedEvent(TicketCreatedEvent ticketCreatedEvent) {
     Phase firstPhaseOfProject =
-            getFirstPhaseByProjectId(ticketCreatedEvent.getProjectId())
-            .orElseThrow( () ->
-                new ImpossibleException("The project with id: " + ticketCreatedEvent.getProjectId() + " has no phases.")
-            );
+            getFirstPhaseByProjectId(ticketCreatedEvent.getProjectId()).get();
 
     firstPhaseOfProject.increaseTicketCount();
     phaseRepository.save(firstPhaseOfProject);
