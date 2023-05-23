@@ -30,7 +30,7 @@ This means that the above mentioned checks may now be performed by the aggregate
 
 <br>
 
-### Example: Checking if a phase is empty before deletion.
+### 1. Example: Checking if a phase is empty before deletion.
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
     
