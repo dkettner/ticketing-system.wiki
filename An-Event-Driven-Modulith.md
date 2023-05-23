@@ -36,16 +36,16 @@ A few examples:
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
     
-    ```
-    eventPublisher
-        .publishEvent(
-            new TicketCreatedEvent(
-                    initializedTicket.getId(), 
-                    initializedTicket.getProjectId(), 
-                    postingUserId
-            )
-         );
-    ```
+```
+eventPublisher
+    .publishEvent(
+        new TicketCreatedEvent(
+                initializedTicket.getId(), 
+                initializedTicket.getProjectId(), 
+                postingUserId
+        )
+     );
+```
 
 
 But it fundamentally changed the way the Ticketing System works and it also introduces other problems in the form of race conditions.
