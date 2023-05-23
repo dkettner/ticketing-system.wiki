@@ -115,7 +115,7 @@ public void postProjectTest() throws Exception {
     // starting the EventCatcher
     eventCatcher.catchEventOfType(ProjectCreatedEvent.class);
     
-    // Mocking an HTTP request and checking the returned response
+    // mocking an HTTP request and checking the returned response
     ProjectPostDto projectPostDto = new ProjectPostDto(projectName, projectDescription);
     MvcResult postResult =
             mockMvc.perform(
@@ -150,13 +150,24 @@ public void postProjectTest() throws Exception {
 
 ### 2. Example: Incoming Event.
 
+In this case a user entity got created which should trigger the creation of a default project for that user.
+The testing process is very similar to the first example:
+
+Starting the EventCatcher.
+
+Mocking the input (the incoming event).
+
+Checking the output (no HTTP response here so only the outgoing event).
+
+Checking the database. Here it only checks if there is actually a project with the correct UUID.
+
 ```
 @Test
 public void consumeUserCreatedEventTest() throws Exception {
     // starting the EventCatcher
     eventCatcher.catchEventOfType(DefaultProjectCreatedEvent.class);
 
-    // Mocking an incoming event.
+    // mocking an incoming event
     UUID mockUserId = UUID.randomUUID();
     String mockUserName = "Stefan Stephens";
     EmailAddress mockEmailAddress = EmailAddress.fromString("Stef.steph@timeless.de");    
