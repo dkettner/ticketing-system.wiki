@@ -103,6 +103,9 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ## Ticket
 ###
 
+- It was found that most people tend to have slightly different interpretations about the differences between a project and a ticket. Some people wanted to have the feature to transform a ticket to a project later on, others wanted to create nested tickets within tickets. But it quickly becaome clear that it would be to complex to add all wanted features and total flexibility to tickets. So for now, in the Ticketing System a ticket is meant to be an atomic task that belongs to a single phase within a project. Other features might get added later.
+- Tickets have a lot of dependencies on other aggregates. They know their project, the phase that they belong to and the users it is assigned to. It is a bad smell that the Tickets entity continues to grow with each feature. 
+
 <br>
 
 
