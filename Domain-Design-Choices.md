@@ -20,7 +20,7 @@ The following features were mentioned by most domain experts:
 - Getting notifications if you got assigned to a ticket.
 - A dedicated Tickets View to keep track of all tickets, regardless of their project.
 
-To address all these needs, multiple iterations were needed and the result is the following data model. To avoid confusions you might also want to check the [definitions](#definitions) below.
+To address all these needs, multiple iterations were needed and the result is the following data model. To have a shared understanding about the used expressions like 'ticket' and 'project' you might also want to check the [definitions](#definitions) below.
 
 <br>
 
