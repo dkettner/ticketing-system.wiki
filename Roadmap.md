@@ -16,7 +16,7 @@
 - [ ] adding proper unit tests
 - [ ] **SCOPES** for adding organizational structures: grouping projects together, defining scope-wide properties
 - [ ] scope-wide labels for tickets and projects
-- [ ] scope-wide project-templates -> will change the way that projects / phases get created and handled in the backend
+- [ ] scope-wide project-templates -> users that belong to a scope will have access to the templates of that scope
 - [ ] scope-wide roles
 - [ ] notifications center
 - [ ] direct messages between users
