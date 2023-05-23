@@ -118,7 +118,8 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ###
 
 - Notifications are not a core feature but they are still extremely useful: It is important to know about incoming invitations, assigned tickets etc. 
-- Currently notifications are being kept very simple with no complex type system for different types of notifications. It is literally just a string that is addressed at a user. This is subject to change: The need for a type system will arise once notifications about other things get added. For example it a future feature could be to 'watch' a ticket and get notified about all updates and comments, not just about assignments.
+- Currently notifications are being kept very simple with no complex type system for different types of notifications. It is literally just a string that is addressed at a user. This is subject to change: The need for a type system will arise once notifications about other things get added. For example a future feature could be to 'watch' a ticket and getting notified about all updates and comments, not just about assignments.
 - Notifications only get created automatically by consuming [events](an-event-driven-modulith). In the future, direct messaging between users and broadcasted messages within [scopes](roadmap) might get added.
+- So notifications (just like most other parts of the Ticketing System) are far from finished.
 
 <br>
