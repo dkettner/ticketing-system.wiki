@@ -121,6 +121,8 @@ public Project addProject(Project project, EmailAddress emailAddress) {
 @Async
 public void handleProjectCreatedEvent(ProjectCreatedEvent projectCreatedEvent) {
     projectDataOfMembershipRepository.save(new ProjectDataOfMembership(projectCreatedEvent.getProjectId()));
+
+
     Membership defaultMembership = new Membership(
             projectCreatedEvent.getProjectId(),
             projectCreatedEvent.getUserId(),
