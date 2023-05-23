@@ -144,10 +144,17 @@ Also in this case it stores the consumed data in a dedicated repository for cons
 ## The Pros
 ###
 
+
+
 <br>
 
 ###
 ## The Cons
 ###
+
+- While the conversion to an event-driven modulith did help in decoupling the aggregates, the inherent dependencies still remain although in the disguise of events.
+- The events introduced asynchronous behaviour which also led to race conditions. Finding and fixing these is hard.
+- It has become more difficult to keep track of all processes that may be happening at once because events may get consumed both synchronously and asynchronously.
+- The Ticketing System is still relatively small but the overhead on published events is already apparent. This makes testing harder and it may even reduce performance if the Ticketing System grows which would mean even more events getting published.
 
 <br>
