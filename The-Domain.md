@@ -90,7 +90,12 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ## Phase
 ###
 
-- To indicate the state or progress of a ticket
+- Phases had multiple iterations because there are many ways to implement them and they have a lot of domain-specific needs.
+- Some of the main problems about phases:
+    1. They need to have an order which may get changed. At the very least, the phases of a project belong together. So we could use some kind of phase manager that manages how phases belong to each other.
+    2. Tickets belong to exactly one phase of a ticket. When deleting a phase, there needs to be a check if the phase is empty (if there are no tickets that reference it). This now gets covered by consuming data about tickets and performing a check against the consumed ticket data. See the [events section](an-event-driven-modulith) for more information.
+    3. One idea was to use templates for phases. This way a new project would only need to reference an already existing template without the need of create new instances of each phase. But without [scopes](roadmap) it was not clear who would have access to a template. Should all users be able to see and use all templates of other users? This scenario was unlikely so templates would only ever belong to one user and the benefits seemed to small.
+- The current approach: Phases are structered in doubled linked lists. So every phase knows its next and previous phase. If for example the next and previous phase are null, the phase knows that it is both the first and last phase of the project (the only one). Organizing the phases in this way covers the need for another componend like a phase manager. The caveat is that debugging the behaviour of linked lists can become troublesome.
 
 <br>
 
