@@ -25,21 +25,6 @@ To address all these needs, multiple iterations were needed and it is still a wo
 <br>
 
 ###
-## Data Model (Vertical View)
-###
-
-This data model gives an overview of the attributes of the aggregates and how they are connected to each other.
-Each rectangle represents an aggregate in the Ticketing System (apart from 'Email Adress' which is a value object). 
-
-A more detailed discussion about implemented business rules and domain related design choices may be found in [[this section]].
-
-<br>
-
-[[/images/data-model.png]]
-
-<br>
-
-###
 ## Definitions
 ###
 
@@ -55,6 +40,19 @@ A more detailed discussion about implemented business rules and domain related d
 | Project Member | Project member is the role with the least permissions within a project. They may not invite other users or modify the project but they can still create, modify and assign tickets to themselves or others. |
 | Project Admin | Project admin is another role with more permissions than a project member. Admins may invite other users, change their role, revoke their membership, modify the phases of the project and also the project details. Admins may even delete a whole project. By default users get accepted project admin memberships for projects that they created. |
 | Notification | A notification is an automatically created message to the user about an event that is deemed of interest for them. This includes incoming project invitations and infos about assigend tickets. |
+
+<br>
+
+###
+## Data Model
+###
+
+This data model gives an overview of the attributes of the aggregates and how they are connected to each other.
+Each rectangle represents an aggregate in the Ticketing System (apart from 'Email Adress' which is a value object). 
+
+<br>
+
+[[/images/data-model.png]]
 
 <br>
 
