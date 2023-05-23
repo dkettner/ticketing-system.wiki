@@ -20,7 +20,41 @@ The following features were mentioned by most domain experts:
 - Getting notifications if you got assigned to a ticket.
 - A dedicated Tickets View to keep track of all tickets, regardless of their project.
 
-To address all these needs, multiple iterations were needed and the result is the following data model. 
+To address all these needs, multiple iterations were needed and the result is the following data model. To avoid confusions you might also want to check the [[Definitions]] below
+
+<br>
+
+###
+## Data Model (Vertical View)
+###
+
+This data model gives an overview of the attributes of the aggregates and how they are connected to each other.
+Each rectangle represents an aggregate in the Ticketing System (apart from 'Email Adress' which is a value object). 
+
+A more detailed discussion about implemented business rules and domain related design choices may be found in [[this section]].
+
+<br>
+
+[[/images/data-model.png]]
+
+<br>
+
+###
+## Definitions
+###
+
+| Name                     | Meaning |
+|--------------------------|---------|
+| User | The digital representation of a person that has signed up for an account on the Ticketing System. |
+| Ticket | Tickets are tasks that need to be taken care of. They may have additional information like due dates. |
+| Project | A project is an organizational structure to manage tickets that belong together. Tickets are shown on a kanban board. |
+| Phase | A phase is a column in the kanban board of the project. Tickets will always belong to a phase and may be moved around to a different phase to indicate the progress or state of the ticket. |
+| Invitation | Other users may be invited to join together in projects. After inviting a user, this user will receive an invitation that may be accepted or declined. An invitation is represented by an unaccepted membership. |
+| Membership | If a user accepts an invitation, their membership gets set to ACCEPTED and they gain permission to access the project. |
+| Role | Within the context of a project, each user with a membership has a role indicating their status and permissions. |
+| Project Member | Project member is the role with the least permissions within a project. They may not invite other users or modify the project but they can still create, modify and assign tickets to themselves or others. |
+| Project Admin | Project admin is another role with more permissions than a project member. Admins may invite other users, change their role, revoke their membership, modify the phases of the project and also the project details. Admins may even delete a whole project. By default users get accepted project admin memberships for projects that they created. |
+| Notification | A notification is an automatically created message to the user about an event that is deemed of interest for them. This includes incoming project invitations and infos about assigend tickets. |
 
 <br>
 
