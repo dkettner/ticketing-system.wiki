@@ -82,8 +82,7 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 
 - Memberships act as the connection between users and projects. Because user and project are both high-level components, they need another entity (membership) to take care of the connection. 
 - The state of the membership is either ACCEPTED or UNACCEPTED. An unaccepted membership is essentially an invitation. So when inviting another user to a project (only project admins are allowed to do so) a new membership gets created but its state is set to UNACCEPTED. Currently there is no need to create a new 'invitation' aggregate because a simple enum may take care of this task. In the future this may change.
-- Memberships are important for the [authorization](security#implementing-authorization) of users.
-- It was decided that not everybody should be able to delete the project and change it phases etc. So there was a need to differentiate between members. The role of a membership is either MEMBER or ADMIN. Roles may get changed by project admins. To have more roles and therefore more flexibility when it comes to permissions, check out [these tutorials](backend#adding-membership-roles).
+- Memberships are important for the [authorization](security#implementing-authorization) of users. It was decided that not everybody should be able to delete the project and change it phases etc. So there was a need to differentiate between members. The role of a membership is either MEMBER or ADMIN. Roles may get changed by project admins. To have more roles and therefore more flexibility when it comes to permissions, check out [these tutorials](backend#adding-membership-roles).
 
 <br>
 
