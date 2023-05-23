@@ -26,11 +26,15 @@
     - [Tech Stack ](overview#tech-stack)
     - [Layers (Horizontal View) ](overview#layers-horizontal-view)
 - ### [[Domain Design Choices]]
-    - [Goals ](#goals)
-    - [Securing a RESTful API ](security#securing-a-restful-api)
-    - [Encryption ](security#encryption)
-    - [The Chosen Approach ](security#the-chosen-approach)
-    - [Implementing Authorization ](security#implementing-authorization)
+    - [Goals ](domain-design-choices#goals)
+    - [Definitions ](domain-design-choices#definitions)
+    - [Data Model ](domain-design-choices#data-model)
+    - [User ](domain-design-choices#user)
+    - [Project ](domain-design-choices#project)
+    - [Membership ](domain-design-choices#membership)
+    - [Phase ](domain-design-choices#phase)
+    - [Ticket ](domain-design-choices#ticket)
+    - [Notification ](domain-design-choices#notification)
 - ### [[The Event-Driven Modulith]]
 - ### [[Security]]
     - [Why Spring Security? ](security#why-spring-security)
