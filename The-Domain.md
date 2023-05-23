@@ -60,11 +60,18 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ## User
 ###
 
+- Every user needs to have a unique email address. It is (apart from the UUID, which is not commonly known by users) the uniqe identifier of people using this system. It is also used for the credentials on login and for the email-claim of the JWT (see [[security]]) because of its unique nature.
+- Users may only modify their own details but every registered user may read the following information of other users: Name and email. This is important for communication (for example inviting other users to a project) because currently there is no mechanism to 'befriend' other users.
+
 <br>
 
 ###
 ## Project
 ###
+
+- As shown in the [data model](#data-model) projects do not know about users, memberships, tickets etc. This is for future-proofing because it is likely that projects may end up being referenced in other contexts as well (view the [roadmap](roadmap) to learn more about scopes). Having projects know all users that belong to it, together with their roles, the phases, the tickets etc. would mean that the entity would steadily grow and become harder to maintain. So projects instead get referenced by phases, tickets, memberships.
+- Every registered user may create new projects but only project admins may edit or delete their respective projects.
+- They are only visible/accessable for users with accepted memberships.
 
 <br>
 
