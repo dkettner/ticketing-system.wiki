@@ -19,19 +19,76 @@ Now we will get to the actual testing strategy. Each test has the same structure
 2. Checking if the output is as expected. This means checking both types of possible outputs: The HTTP response (if applicable) and also the outgoing events (did the aggregate publish the correct events with the expected content).
 3. Checking if the input triggered the expcted changes in the database because we actually do care about what happened on the island.
 
+To check outgoing events, a small tool got written, the EventCatcher. The next part will explain how to use it.
+
+<br>
+
+###
+## EventCatcher
+###
+
+Older iterations of the tests used Thread.sleep() to give the Ticketing System enough time to fully finish its tasks because on slow machines it might actually take a few extra milliseconds before the correct events gets published. Not having waiting intervals at all would cause awkward situations where  some tests would fail on slow machines but succeed on fast ones. 
+
+But having to rely on Thread.sleep() with a fixed amount of time (even slower machines could maybe take even longer that a few milliseconds) had a bad smell about it. Setting the interval longer would mean that even fast machines would take very long during the tests. 
+
+The EventCatcher fulfills the simple task of catching the first event of a specific type asynchronously after it has been started. It will wait at a chosen point in the code for at most 10 seconds but will return earlier if an event of the correct type has been caught. This means that slow machines get enough time to perform their tasks and fast ones do actually benefit from their higher performance.
+
+Below is the source code of the EventCatcher:
+```
+@Service
+public class EventCatcher {
+    private DomainEvent event = null;
+    private Class<? extends DomainEvent> typeOfClass = null;
+
+    @Getter
+    private Boolean isListening = false;
+
+    public void catchEventOfType(Class<? extends DomainEvent> eventClass) {
+        typeOfClass = eventClass;
+        event = null;
+        isListening = true;
+    }
+
+    public Boolean isOfSpecifiedType(Object newEvent) {
+        return typeOfClass.isInstance(newEvent);
+    }
+
+    public Boolean hasCaughtEvent() {
+        return event != null;
+    }
+
+    public DomainEvent getEvent() {
+        DomainEvent tempEvent = event;
+        event = null;
+        return tempEvent;
+    }
+
+    @EventListener(condition = "@eventCatcher.isListening && @eventCatcher.isOfSpecifiedType(#newEvent)")
+    public void onApplicationEvent(DomainEvent newEvent) {
+        isListening = false;
+        event = newEvent;
+    }
+}
+```
+(/tests/java/blob/util/EventCatcher.java)
+
 <br>
 
 ###
 ## Examples
 ###
 
-The following two examples will illustrate how above mentioned strategy got implemented. 
+The following two examples will illustrate how the above mentioned strategy got implemented. 
 
 ### 1. Example: Incoming HTTP request.
+
+When testing in the case of an incoming POST project request.
 
 <br>
 
 ### 2. Example: Incoming Event.
+
+
 
 <br>
  
