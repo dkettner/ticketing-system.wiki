@@ -10,7 +10,7 @@ We will use the [modular design](an-event-driven-modulith#the-pros) of the Ticke
 
 From this perspective there are only two possible types of inputs: Incoming HTTP requests or events of other aggregates. 
 
-There are also only two possible outputs: The HTTP response and/or outgoing events (events that the aggregate itself publishes for the outer world).
+There are also only two possible outputs: The HTTP response and/or outgoing events (events that the aggregate itself publishes for the outer world in response to the input).
 
 <br>
 
