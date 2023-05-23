@@ -125,6 +125,7 @@ public void handleProjectCreatedEvent(ProjectCreatedEvent projectCreatedEvent) {
 (/membership/domain/MembershipDomainService.java)
 
 Also in this case it stores the consumed data in a dedicated repository for consumed project data for later because it needs to know, if a project exists, when a user trys to post a new membership for it.
+
 <br>
 
 ###
