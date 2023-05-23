@@ -48,7 +48,7 @@ eventPublisher
 ```
 (/ticket/domain/TicketDomainService.java)
 
-Then the phase domain service consumes that event and updates its own data:
+Then the phase domain service consumes that event and updates its own data. In this example it just updates a simple counter because this is the only aspect that is of interest for the phase domain service: The number of tickets, not which tickets.
 
 ```
 @EventListener
@@ -63,7 +63,11 @@ public void handleTicketCreatedEvent(TicketCreatedEvent ticketCreatedEvent) {
     phaseRepository.save(firstPhaseOfProject);
 }
 ```
- 
+(/phase/domain/PhaseDomainService.java)
+
+Of course the phase domain service has to also consume other events like the TickePhaseUpdatedEvent and the TicketDeletedEvent.
+
+-> Creating an accepted membership for a user on project creation
 
 But it fundamentally changed the way the Ticketing System works and it also introduces other problems in the form of race conditions.
 The chosen way to decouple 
