@@ -46,7 +46,24 @@ eventPublisher
         )
      );
 ```
+(/ticket/domain/TicketDomainService.java)
 
+Then the phase domain service consumes that event and updates its own data:
+
+```
+@EventListener
+public void handleTicketCreatedEvent(TicketCreatedEvent ticketCreatedEvent) {
+    Phase firstPhaseOfProject =
+            getFirstPhaseByProjectId(ticketCreatedEvent.getProjectId())
+            .orElseThrow( () ->
+                new ImpossibleException("The project with id: " + ticketCreatedEvent.getProjectId() + " has no phases.")
+            );
+
+    firstPhaseOfProject.increaseTicketCount();
+    phaseRepository.save(firstPhaseOfProject);
+}
+```
+ 
 
 But it fundamentally changed the way the Ticketing System works and it also introduces other problems in the form of race conditions.
 The chosen way to decouple 
