@@ -24,7 +24,8 @@ These dependencies became even more obvious once [authorization](security#implem
 ###
 
 By introducing events, it was possible to decouple the aggregates a bit. 
-Each change(create/patch/delete) to an entity of an aggregate now triggers an event which may be consumed by other aggregates. If these aggregates are interested in that change, they may store the aspect of that data that is useful to them or even perform other changes within their own boundaries.
+
+Each change(create/patch/delete) to an entity of an aggregate now triggers an event containing data about these changes. The published events may then get consumed by other aggregates. If these aggregates are interested in that change, they may store the aspect of that data that is useful to them or even perform other changes within their own boundaries.
 
 This means that the above mentioned checks may now be performed by the aggregates themselves instead of relying on others because they already consumed all the information they need. Also the aggregates do not need to inform other aggregates directly about changes to its entities. They just publish an event and do not need to care what others might do with this information.
 
