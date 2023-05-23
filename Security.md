@@ -69,7 +69,7 @@ The following examples will illustrate how the checks work:
 <details>
 <summary> 1. Users may only delete themselves. </summary>
 
->The _hasAuthority_-directive checks, if the user has the needed authority during this transaction. Using [SpEL](https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/expressions.html) we can access the parameters of the method. So by reading the UUID from the user that shall be deleted, it is possible to construct the needed authority 'ROLE_USER_XXXXXXX'.
+>The _hasAuthority_-directive checks, if the user has the needed authority during this transaction. Using [SpEL](https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/expressions.html) we can access the parameters of the method. So by reading the UUID of the user that shall be deleted, it is possible to construct the needed authority 'ROLE_USER_XXXXXXX'.
 >
 >```
 >@PreAuthorize("hasAuthority('ROLE_USER_'.concat(#id))")
