@@ -15,11 +15,10 @@ There are also only two possible outputs: The HTTP response and/or outgoing even
 <br>
 
 Now we will get to the actual testing strategy. Each test has the same structure:
-1. Mocking the input (HTTP request or event).
-2. Checking if the output is as expected. This means checking both types of possible outputs: The HTTP response (if applicable) and also the outgoing events (did the aggregate publish the correct events with the expected content).
-3. Checking if the input triggered the expcted changes in the database because we actually do care about what happened on the island.
-
-To check outgoing events, a small tool got written, the EventCatcher. The next part will explain how to use it.
+1. Starting the [EventCatcher](#eventcatcher). A tool written for these tests to catch outgoing events.
+2. Mocking the input (HTTP request or event).
+3. Checking if the output is as expected. This means checking both types of possible outputs: The HTTP response (if applicable) and also the outgoing events (did the aggregate publish the correct events with the expected content).
+4. Checking if the input triggered the expcted changes in the database because we actually do care about what happened on the island.
 
 <br>
 
@@ -101,11 +100,7 @@ The following two examples will illustrate how the [testing strategy](#testing-p
 
 ### 1. Example: Incoming HTTP request.
 
-When testing in the case of an incoming POST project request.
-
-<br>
-
-### 2. Example: Incoming Event.
+In the case of an incoming HTTP request we start by configuring the EventCatcher. Then we mock the request and check the first type of output: The HTTP response. Afterwards the second type of output gets tested: The outgoing event. At the end when all changes have been made, the database gets tested to check if the expected changes have actually taken place.
 
 ```
 @Test
@@ -143,6 +138,9 @@ public void postProjectTest() throws Exception {
 }
 ```
 
+<br>
+
+### 2. Example: Incoming Event.
 
 
 <br>
