@@ -28,8 +28,6 @@ Each change(create/patch/delete) to an entity of an aggregate now triggers an ev
 
 This means that the above mentioned checks may now be performed by the aggregates themselves instead of relying on others because they already consumed all the information they need.
 
-<br>
-
 ### 1. Example: Checking if a phase is empty before deletion.
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
