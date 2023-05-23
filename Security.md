@@ -40,14 +40,29 @@ Currently there is no encrypted transmission of data. There is a [TLS Branch](ht
 ###
 
 Because of the above mentioned reasons, the Ticketing System uses the Spring Security Framework and JWTs:
-Users send HTTP requests to 'POST /authentications' and will receive JWTs. 
+Users send HTTP requests to 'POST /authentications' and will receive JWTs. (No authentication needed for creating an account. This can be configured in the filter chains of Spring Security.)
 
 There are multiple ways to add JWTs to HTTP requests with the most secure option being a secure cookie that gets set by the backend and cannot be read by the browser. This cookie gets added automatically with each request to the backend. However, this option is currently not viable because modern browsers only accept secure cookies from verified sources. This means that without TLS encryption it is not possible. 
 
 Instead the Ticketing System uses a different but still widely used approach: Setting a bearer token ("Bearer " + JWT) in the authorization header of the HTTP request. The obvious disadvantage is that the bearer token can be read from the headers if the request gets intercepted.
 
-Also, the Ticketing System does not use OAuth2 because another security measure is that the system is meant to be hosted on a private machine in a local network (reducing most security risks). So no public hosting and no dependency on external services is allowed. 
+Also, it does not use OAuth2 because another security measure is that the system is meant to be hosted on a private machine in a local network (reducing most security risks). So no public hosting and no dependency on external services is allowed. 
 
 Future iterations will aim to be secure enough to get hosted publicly. These will use all the security measures which cannot be used right now: TLS encryption, secure cookies instead of bearer tokens and OAuth2.
+
+<br>
+
+###
+## Authorization In the Ticketing System
+###
+
+When the Ticketing System backend receives a request to a protected endpoint, it validates the token and on success it will collect all authorities of the user who is specified in the email-claim of the JWT. These authorities are accessable during the transaction and can be used to check if the user has the necessary permissions. This happens on every incoming request and also ensures that the authorities are always up-to-date, even if a new authority gets added after the user received their JWT.
+
+Every user has at least one authority: 'ROLE_USER_XXXXXXX' with the UUID of the user at the end (authorities need to start with 'ROLE_'). Also for every accepted membership, another authority gets added which is based on their role within the project: 'ROLE_PROJECT_MEMBER_YYYYYYY' and 'ROLE_PROJECT_ADMIN_YYYYYYYY' with the UUID of the project at the end. 
+
+With these three types of authorities the application service of each aggregate may check if a user has the necessary permissions. This gets accomplished by annotating each method with @PreAuthorize. This annotation accepts a condition that must be fulfilled when calling the method. Otherwise the transaction gets aborted and the client receives either a 403 or 404 response.
+
+In the following example (/user/application/UserApplicationService.java) 
+
 
 <br>
