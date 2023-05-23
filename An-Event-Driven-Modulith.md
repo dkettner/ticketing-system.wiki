@@ -5,7 +5,7 @@
 During development it became clear that some aggregates had dependencies on other aggreagtes in the form of either checks or by triggering changes in other aggregates.
 
 A few examples of checks:
-- Before deleting a phase the phase domain service needs to know if there are still tickets that reference that phase. So it would have to ask the ticket domain service before performing a task that the phase domain service should have full control over.
+- Before deleting a phase the phase domain service needs to know if there are still tickets that reference that phase. So it would have to ask the ticket domain service for permission before performing a task that the phase domain service should have full control over.
 - When creating a ticket, it needs to get assigned to the first phase of its project. So the ticket domain service would need to ask the phase domain service.
 - Also during ticket creation the ticket domain service needs to know if the project it got posted to actually exists.
 
