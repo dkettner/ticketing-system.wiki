@@ -60,7 +60,7 @@ Below you will find the indivdual tasks of each service.
 
     The result of the operation gets returned to the application service. Note that the domain service does not need to concern with permissions, DTOs or HTTP requests. 
 
-    Another important part is the handling of incoming events and the publishment of its own events (for example the ProjectCreatedEvent). Please refer to the dedicated [[event section]] in this wiki to learn more about this.
+    Another important part is the handling of incoming events and the publishment of its own events (for example the ProjectCreatedEvent). Please refer to the dedicated [event section](an-event-driven-modulith) in this wiki to learn more about this.
 - **Repository:** Manages entities. It might trigger changes in the database upon a succesful return.
 
 <br>
