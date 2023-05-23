@@ -20,7 +20,7 @@ These dependencies became even more obvious once [authorization](security#implem
 <br>
 
 ###
-## The Solution ... ?
+## The Solution
 ###
 
 By introducing events, it was possible to decouple the aggregates a bit. 
