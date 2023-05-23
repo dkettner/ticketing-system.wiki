@@ -26,6 +26,11 @@
     - [Tech Stack ](overview#tech-stack)
     - [Layers (Horizontal View) ](overview#layers-horizontal-view)
 - ### [[Domain Design Choices]]
+    - [Goals ](#goals)
+    - [Securing a RESTful API ](security#securing-a-restful-api)
+    - [Encryption ](security#encryption)
+    - [The Chosen Approach ](security#the-chosen-approach)
+    - [Implementing Authorization ](security#implementing-authorization)
 - ### [[The Event-Driven Modulith]]
 - ### [[Security]]
     - [Why Spring Security? ](security#why-spring-security)
