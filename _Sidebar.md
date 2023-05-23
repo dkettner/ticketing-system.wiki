@@ -36,6 +36,11 @@
     - [Ticket ](the-domain#ticket)
     - [Notification ](the-domain#notification)
 - ### [[An Event Driven Modulith]]
+    - [The Problem ](an-event-driven-modulith#the-problem)
+    - [The Solution ](an-event-driven-modulith#the-solution)
+    - [Examples ](an-event-driven-modulith#examples)
+    - [The Pros ](an-event-driven-modulith#the-pros)
+    - [The Cons ](an-event-driven-modulith#the-cons)
 - ### [[Security]]
     - [Why Spring Security? ](security#why-spring-security)
     - [Securing a RESTful API ](security#securing-a-restful-api)
