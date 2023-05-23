@@ -78,7 +78,8 @@ Here is an example of how to use the EventCatcher. First it gets started by call
 eventCatcher.catchEventOfType(MembershipAcceptedEvent.class);
 
 // Mocking an event.
-MembershipAcceptedEvent event1 = new MembershipAcceptedEvent(UUID.randomUUID(), UUID.randomUUID(), UUID.randomUUID());
+MembershipAcceptedEvent event1 = 
+    new MembershipAcceptedEvent(UUID.randomUUID(), UUID.randomUUID(), UUID.randomUUID());
 eventPublisher.publishEvent(event1);
 
 // Pausing at this point for at most 10 seconds, otherwise an exception gets thrown. 
