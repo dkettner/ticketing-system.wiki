@@ -58,8 +58,6 @@ public void handleTicketCreatedEvent(TicketCreatedEvent ticketCreatedEvent) {
 ```
 (/phase/domain/PhaseDomainService.java)
 
-Of course the phase domain service has to also consume other events like the TickePhaseUpdatedEvent and the TicketDeletedEvent to stay updated. 
-
 Now the phase domain service may perform the check itself without relying on the ticket domain service because it already has the data it needs:
 ```
 public void deleteById(UUID id) throws NoPhaseFoundException, LastPhaseException {
@@ -79,9 +77,7 @@ public void deleteById(UUID id) throws NoPhaseFoundException, LastPhaseException
 
 }
 ```
+Of course the phase domain service has to also consume other events like the TickePhaseUpdatedEvent and the TicketDeletedEvent to stay updated. 
 
--> Creating an accepted membership for a user on project creation
-
-But it fundamentally changed the way the Ticketing System works and it also introduces other problems in the form of race conditions.
-The chosen way to decouple 
+### 2. Example: Creating an accepted membership for a user on project creation
 
