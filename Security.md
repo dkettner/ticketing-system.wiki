@@ -82,7 +82,7 @@ public void deleteUserById(UUID id) {
 <details>
 <summary> 2. Project admins as well as project members may get the tickets of a project. </summary>
 
->The _hasAnyAuthority_-directive checks, if the user has at least one of the listed authorities. To construct the needed authorities we need the UUID of >the project but in this example this UUID is not found in the parameter list. To still get his information, we may access the domain sercive of the >ticket and get the projectId of the the specified ticket.
+>The _hasAnyAuthority_-directive checks, if the user has at least one of the listed authorities. To construct the needed authorities we need the UUID of the project but in this example this UUID is not found in the parameter list. To still get his information, we may access the domain sercive of the ticket and get the projectId of the the specified ticket.
 >
 >```
 >@PreAuthorize("hasAnyAuthority(" +
