@@ -89,7 +89,7 @@ Of course the phase domain service has to also consume other events like the Tic
 
 After a project has been posted, a new membership also has to be created in order for the user to [have permission](security#implementing-authorization) to access the new project.
 
-On project creation the project domain service publishes the ProjectCreatedEvent:
+On project creation the project domain service publishes the ProjectCreatedEvent ...
 ```
 public Project addProject(Project project, EmailAddress emailAddress) {
     UUID userId = getUserIdByUserEmailAddress(emailAddress);
@@ -108,6 +108,23 @@ public Project addProject(Project project, EmailAddress emailAddress) {
 ```
 (/project/domain/ProjectDomainService.java)
 
+... and the membership domain service consumes it. It creates an accepted project admin membership for the user. 
+```
+@EventListener
+@Async
+public void handleProjectCreatedEvent(ProjectCreatedEvent projectCreatedEvent) {
+    projectDataOfMembershipRepository.save(new ProjectDataOfMembership(projectCreatedEvent.getProjectId()));
+    Membership defaultMembership = new Membership(
+            projectCreatedEvent.getProjectId(),
+            projectCreatedEvent.getUserId(),
+            Role.ADMIN
+    );
+    this.addDefaultMembership(defaultMembership);
+}
+```
+
+
+Also in this case it stores the consumed data in a dedicated repository for consumed project data for later because it needs to know, if a project exists, when a user trys to post a new membership for it.
 <br>
 
 ###
