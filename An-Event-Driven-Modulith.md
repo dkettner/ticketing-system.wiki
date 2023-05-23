@@ -28,6 +28,8 @@ Each change(create/patch/delete) to an entity of an aggregate now triggers an ev
 
 This means that the above mentioned checks may now be performed by the aggregates themselves instead of relying on others because they already consumed all the information they need.
 
+<br>
+
 ### 1. Example: Checking if a phase is empty before deletion.
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
@@ -77,7 +79,45 @@ public void deleteById(UUID id) throws NoPhaseFoundException, LastPhaseException
 
 }
 ```
+(/phase/domain/PhaseDomainService.java)
+
 Of course the phase domain service has to also consume other events like the TickePhaseUpdatedEvent and the TicketDeletedEvent to stay updated. 
 
-### 2. Example: Creating an accepted membership for a user on project creation
+<br>
 
+### 2. Example: Creating an accepted membership for a user on project creation.
+
+After a project has been posted, a new membership also has to be created in order for the user to [have permission](security#implementing-authorization) to access the new project.
+
+On project creation the project domain service publishes the ProjectCreatedEvent:
+```
+public Project addProject(Project project, EmailAddress emailAddress) {
+    UUID userId = getUserIdByUserEmailAddress(emailAddress);
+    Project initializedProject = projectRepository.save(project);
+
+    eventPublisher
+        .publishEvent(
+            new ProjectCreatedEvent(
+                initializedProject.getId(), 
+                userId
+            )
+        );
+
+    return initializedProject;
+}
+```
+(/project/domain/ProjectDomainService.java)
+
+<br>
+
+###
+## The Pros
+###
+
+<br>
+
+###
+## The Cons
+###
+
+<br>
