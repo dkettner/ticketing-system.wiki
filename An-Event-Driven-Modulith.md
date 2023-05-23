@@ -37,7 +37,7 @@ Hopefully the following examples will help to illustrate the above mentioned poi
 ## Examples
 ###
 
-### 1. Example (checking): Checking if a phase is empty before deletion.
+### 1. Example: Checking if a phase is empty before deletion.
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
     
@@ -92,7 +92,7 @@ Of course the phase domain service has to also consume other events like the Tic
 
 <br>
 
-### 2. Example (triggering changes in other aggregates): Creating an accepted membership for a user on project creation.
+### 2. Example: Creating an accepted membership for a user on project creation.
 
 After a project has been posted, a new membership also needs to be created in order for the user to [have permission](security#implementing-authorization) to access the new project.
 
