@@ -15,10 +15,6 @@ Triggering changes in other aggregates:
 
 And all these things would need to happen during the transaction of one HTTP request. This was a serious problem and more than just a bad smell.
 
-
-
-These dependencies became even more obvious once [authorization](security#implementing-authorization) got added:
-- 
-- s
+These dependencies became even more obvious once [authorization](security#implementing-authorization) got added because the aggreates were not able to perform their own security checks with calling the user domain service (to get the matching UUID for the email specified in the email-claim of the JWT).
 
 <br>
