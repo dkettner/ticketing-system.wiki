@@ -120,7 +120,11 @@ public Project addProject(Project project, EmailAddress emailAddress) {
 @EventListener
 @Async
 public void handleProjectCreatedEvent(ProjectCreatedEvent projectCreatedEvent) {
-    projectDataOfMembershipRepository.save(new ProjectDataOfMembership(projectCreatedEvent.getProjectId()));
+    projectDataOfMembershipRepository.save(
+        new ProjectDataOfMembership(
+                projectCreatedEvent.getProjectId()
+        )
+    );
 
     Membership defaultMembership = new Membership(
             projectCreatedEvent.getProjectId(),
