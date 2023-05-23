@@ -105,7 +105,8 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ## Ticket
 ###
 
-- It was found that most people tend to have slightly different interpretations about the differences between a project and a ticket. Some people wanted to have the feature to transform a ticket to a project later on, others wanted to create nested tickets within tickets. But it quickly become clear that it would be too complex to add all wanted features and total flexibility to tickets. So for now, in the Ticketing System a ticket is meant to be an atomic task that belongs to a single phase within a project. Other features will get added later.
+- It was found that most people tend to have slightly different interpretations about the differences between a project and a ticket. Some people wanted to have the feature to transform a ticket to a project later on, others wanted to create nested tickets within tickets. But it quickly became clear that it would be too complex to add all wanted features and total flexibility to tickets. So for now, in the Ticketing System a ticket is meant to be an atomic task that belongs to a single phase within a project. Other features will get added later.
+- Some of the other important features that got cut due to complexity: Historization of changes and the possibility to post comments to tickets. See the [[Roadmap]] for information about when these features might get added.
 - When creating a new ticket it is automatically assigned to the first phase of a project. This gets accomplished by checking the consumed data of existing phases. See the [events section](an-event-driven-modulith) for more information.
 - Tickets have a lot of dependencies on other aggregates. They know their project, the phase that they belong to and the users it is assigned to. It is a bad smell that the Tickets entity continues to grow with each feature.
 
@@ -115,5 +116,8 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ###
 ## Notification
 ###
+
+- Notifications are not a core feature but they are still extremely useful: It is important to know about incoming invitations, assigned tickets etc.
+- Notifications only get created automatically by consuming [events](an-event-driven-modulith). In the future direct messaging between users and broadcasted messages within [scopes](roadmap) might get added.
 
 <br>
