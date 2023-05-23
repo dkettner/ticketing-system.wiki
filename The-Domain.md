@@ -83,6 +83,8 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 - Memberships act as the connection between users and projects. Because user and project are both high-level components, they need another entity (membership) to take care of the connection. 
 - The state of the membership is either ACCEPTED or UNACCEPTED. An unaccepted membership is essentially an invitation. So when inviting another user to a project (only project admins are allowed to do so) a new membership gets created but its state is set to UNACCEPTED. Currently there is no need to create a new 'invitation' aggregate because a simple enum may take care of this task. In the future this may change.
 - Memberships are important for the [authorization](security#implementing-authorization) of users. It was decided that not everybody should be able to delete the project and change it phases etc. So there was a need to differentiate between members. The role of a membership is either MEMBER or ADMIN. Roles may get changed by project admins. To have more roles and therefore more flexibility when it comes to permissions, check out [these tutorials](backend#adding-membership-roles).
+- When creating a new project, the posting user will receive an already accepted project admin membership. Otherwise that user would not be able to access and modify a new project. 
+- It was decided that every project would need at least one admin. So when the last admin leaves a project without promoting another project member to admin, a different project member (for now a randomly chosen one) gets promoted. This means that the last user of a project will always be an admin. If that admin also leaves a project, the project will get deleted.
 
 <br>
 
@@ -104,7 +106,8 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Emai
 ###
 
 - It was found that most people tend to have slightly different interpretations about the differences between a project and a ticket. Some people wanted to have the feature to transform a ticket to a project later on, others wanted to create nested tickets within tickets. But it quickly become clear that it would be too complex to add all wanted features and total flexibility to tickets. So for now, in the Ticketing System a ticket is meant to be an atomic task that belongs to a single phase within a project. Other features will get added later.
-- Tickets have a lot of dependencies on other aggregates. They know their project, the phase that they belong to and the users it is assigned to. It is a bad smell that the Tickets entity continues to grow with each feature. 
+- When creating a new ticket it is automatically assigned to the first phase of a project. This gets accomplished by checking the consumed data of existing phases. See the [events section](an-event-driven-modulith) for more information.
+- Tickets have a lot of dependencies on other aggregates. They know their project, the phase that they belong to and the users it is assigned to. It is a bad smell that the Tickets entity continues to grow with each feature.
 
 <br>
 
