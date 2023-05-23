@@ -144,7 +144,14 @@ Also in this case it stores the consumed data in a dedicated repository for cons
 ## The Pros
 ###
 
+- The aggregates got decoupled, enabling them to perform their tasks without relying on other aggregates.
+- Aggregates do not need to explicitly inform others of changes to their entities. 
+- This also means that they do not need to keep track of which aggregates need their information. Adding new aggregates which consume data would not mean changes in the code of the publishing aggregates.
+- Changing to an event-driven architecture was also a first step to a modular design which might even lead to what Martin Fowler would call a modulith. 
 
+    A modulith is a description for an architecture that lies somewhere between micro-services and monoliths. By strictly decoupling all modules (or aggregates in this case) one would try to benefit from known advantages of micro-services while avoiding their overall complexity. 
+
+   It would even be possible to change to a full micro-service architecture later on But following the YAGNI principle this should only be done if the need actually arises (it probably will not).
 
 <br>
 
@@ -155,5 +162,6 @@ Also in this case it stores the consumed data in a dedicated repository for cons
 - While the conversion to an event-driven modulith did help in decoupling the aggregates, the inherent dependencies still remain although in the disguise of events.
 - The events introduced asynchronous behaviour making it more difficult to keep track of all processes that may be happening at once. This also led to race conditions. Finding and fixing these is hard.
 - The Ticketing System is still relatively small but the overhead on published events is already apparent. This makes testing harder and it may even reduce performance once the Ticketing System grows larger which would mean even more events getting published.
+- Redundant data: Due to each aggregate consuming and storing data of other aggregates, the consumed data is actually redundant which increases the amount of needed memory space in the database.
 
 <br>
