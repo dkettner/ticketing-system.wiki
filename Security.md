@@ -62,7 +62,9 @@ Every user has at least one authority: 'ROLE_USER_XXXXXXX' with the UUID of the 
 
 With these three types of authorities each aggregate may check if a user has the necessary permissions. This always happens inside the application service before any changes in the domain may get triggered. The methods in the application services are annoted with @PreAuthorize which accepts a condition that must be fulfilled when calling the method. Otherwise the transaction gets aborted and the client receives either a 403 or 404 response.
 
-The following examples will illustrate how these checks work:
+<br>
+
+The following examples will illustrate how the checks work:
 
 <details>
 <summary> 1. Users may only delete themselves. </summary>
