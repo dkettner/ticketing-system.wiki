@@ -192,3 +192,11 @@ public void consumeUserCreatedEventTest() throws Exception {
 
 <br>
  
+###
+## Problems
+###
+
+- As mentioned above, this approach is still missing unit tests.
+- There may be race conditions which only appear in stress tests with multiple requests/events coming at once. Currently there are no stress tests.
+
+<br>
