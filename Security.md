@@ -62,7 +62,40 @@ Every user has at least one authority: 'ROLE_USER_XXXXXXX' with the UUID of the 
 
 With these three types of authorities the application service of each aggregate may check if a user has the necessary permissions. This gets accomplished by annotating each method with @PreAuthorize. This annotation accepts a condition that must be fulfilled when calling the method. Otherwise the transaction gets aborted and the client receives either a 403 or 404 response.
 
-In the following example (/user/application/UserApplicationService.java) 
+The following three examples will illustrate how these checks work:
 
+<details>
+<summary> 1. Users may only delete themselves. </summary>
+
+The _hasAuthority_-directive checks, if the user has the needed authority during this transaction. Using [SpEL] we can access the parameters of the method. So by reading the UUID from the user that shall be deleted, it is possible to generate the needed authority 'ROLE_USER_XXXXXXX'.
+
+```
+@PreAuthorize("hasAuthority('ROLE_USER_'.concat(#id))")
+public void deleteUserById(UUID id) {
+    userDomainService.deleteById(id);
+}
+```
+(/user/application/UserApplicationService.java) 
+
+</details>
+
+<details>
+<summary> 2. Project admins as well as project members may get the tickets of a project. </summary>
+
+>The _hasAnyAuthority_-directive checks, if the user has at least one of the listed authorities. To construct the needed authorities we need the UUID of >the project but in this example this UUID is not found in the parameter list. To still get his information, we may access the domain sercive of the >ticket and get the projectId of the the specified ticket.
+>
+>```
+>@PreAuthorize("hasAnyAuthority(" +
+>    "'ROLE_PROJECT_ADMIN_'.concat(@ticketDomainService.getProjectIdByTicketId(#id)), " +
+>    "'ROLE_PROJECT_MEMBER_'.concat(@ticketDomainService.getProjectIdByTicketId(#id)))")
+>public TicketResponseDto getTicketById(UUID id) {
+>    Ticket ticket = ticketDomainService.getTicketById(id);
+>    return dtoMapper.mapTicketToTicketResponseDto(ticket);
+>}
+>```
+> 
+>(/user/application/UserApplicationService.java) 
+
+</details>
 
 <br>
