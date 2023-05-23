@@ -97,7 +97,7 @@ MembershipAcceptedEvent membershipAcceptedEvent = (MembershipAcceptedEvent) even
 ## Examples
 ###
 
-The following two examples will illustrate how the above mentioned strategy got implemented. 
+The following two examples will illustrate how the [testing strategy](#testing-philosophy) got implemented. 
 
 ### 1. Example: Incoming HTTP request.
 
@@ -106,6 +106,42 @@ When testing in the case of an incoming POST project request.
 <br>
 
 ### 2. Example: Incoming Event.
+
+```
+@Test
+public void postProjectTest() throws Exception {
+    // starting the EventCatcher
+    eventCatcher.catchEventOfType(ProjectCreatedEvent.class);
+    
+    // Mocking an HTTP request and checking the returned response
+    ProjectPostDto projectPostDto = new ProjectPostDto(projectName, projectDescription);
+    MvcResult postResult =
+            mockMvc.perform(
+                            post("/projects")
+                                    .contentType(MediaType.APPLICATION_JSON)
+                                    .content(objectMapper.writeValueAsString(projectPostDto))
+                                    .cookie(new Cookie("jwt", jwt)))
+                    .andExpect(status().isCreated())
+                    .andExpect(jsonPath("$.id").exists())
+                    .andExpect(jsonPath("$.name").value(projectPostDto.getName()))
+                    .andExpect(jsonPath("$.description").value(projectPostDto.getDescription()))
+                    .andReturn();
+
+    // testing the outgoing event -> ProjectCreatedEvent
+    await().until(eventCatcher::hasCaughtEvent);
+    ProjectCreatedEvent projectCreatedEvent = (ProjectCreatedEvent) eventCatcher.getEvent();
+    assertEquals(projectId, projectCreatedEvent.getProjectId());
+    assertEquals(userId, projectCreatedEvent.getUserId());
+
+    // testing the changes in the database
+    String postResponse = postResult.getResponse().getContentAsString();
+    projectId = UUID.fromString(JsonPath.parse(postResponse).read("$.id"));
+    Project project = projectDomainService.getProjectById(projectId);
+    assertEquals(projectId, project.getId());
+    assertEquals(projectPostDto.getName(), project.getName());
+    assertEquals(projectPostDto.getDescription(), project.getDescription());
+}
+```
 
 
 
