@@ -48,7 +48,7 @@ To address all these needs, multiple iterations were needed and it is still a wo
 ###
 
 This data model gives an overview of the attributes of the aggregates and how they are connected to each other.
-Each rectangle represents an aggregate in the Ticketing System (apart from 'Email Adress' which is a value object). 
+Each rectangle represents an aggregate in the Ticketing System (apart from 'Mail Adress' which is a value object). 
 
 <br>
 
