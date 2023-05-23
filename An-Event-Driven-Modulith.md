@@ -30,9 +30,7 @@ This means that the above mentioned checks may now be performed by the aggregate
 
 <br>
 
-A few examples:
-
--> Checking if a phase is empty before deletion.
+1. Example: Checking if a phase is empty before deletion.
  
 After a ticket got created, the ticket domain service will publish the TicketCreatedEvent:
     
@@ -48,7 +46,7 @@ eventPublisher
 ```
 (/ticket/domain/TicketDomainService.java)
 
-Then the phase domain service consumes that event and updates its own data. In this example it just updates a simple counter because this is the only aspect that is of interest for the phase domain service: The number of tickets, not which tickets.
+Then the phase domain service consumes that event and updates its own data. In this example it just updates a simple counter because this is the only aspect that is of interest for the phase domain service: The number of tickets, not which tickets exactly.
 
 ```
 @EventListener
