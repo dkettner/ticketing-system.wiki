@@ -56,26 +56,26 @@ Future iterations will aim to be secure enough to get hosted publicly. These wil
 ## Authorization In The Ticketing System
 ###
 
-When the Ticketing System backend receives a request to a protected endpoint, it validates the token and on success it will collect all authorities of the user who is specified in the email-claim of the JWT. These authorities are accessable during the transaction and can be used to check if the user has the necessary permissions. This happens on every incoming request and also ensures that the authorities are always up-to-date, even if a new authority gets added after the user received their JWT.
+Upon receiving a request to a protected endpoint, the backend validates the token and on success it collects all authorities of the user who is specified in the email-claim of the JWT. These authorities are accessable during the transaction and can be used to check if the user has the necessary permissions. This happens on every incoming request and also ensures that the authorities are always up-to-date, even if a new authority gets added after the user received their JWT.
 
 Every user has at least one authority: 'ROLE_USER_XXXXXXX' with the UUID of the user at the end (authorities need to start with 'ROLE_'). Also for every accepted membership, another authority gets added which is based on their role within the project: 'ROLE_PROJECT_MEMBER_YYYYYYY' and 'ROLE_PROJECT_ADMIN_YYYYYYYY' with the UUID of the project at the end. 
 
-With these three types of authorities the application service of each aggregate may check if a user has the necessary permissions. This gets accomplished by annotating each method with @PreAuthorize. This annotation accepts a condition that must be fulfilled when calling the method. Otherwise the transaction gets aborted and the client receives either a 403 or 404 response.
+With these three types of authorities each aggregate may check if a user has the necessary permissions. This always happens inside the application service before any changes in the domain may get triggered. The methods in the application services are annoted with @PreAuthorize which accepts a condition that must be fulfilled when calling the method. Otherwise the transaction gets aborted and the client receives either a 403 or 404 response.
 
-The following three examples will illustrate how these checks work:
+The following examples will illustrate how these checks work:
 
 <details>
 <summary> 1. Users may only delete themselves. </summary>
 
-The _hasAuthority_-directive checks, if the user has the needed authority during this transaction. Using [SpEL] we can access the parameters of the method. So by reading the UUID from the user that shall be deleted, it is possible to generate the needed authority 'ROLE_USER_XXXXXXX'.
-
-```
-@PreAuthorize("hasAuthority('ROLE_USER_'.concat(#id))")
-public void deleteUserById(UUID id) {
-    userDomainService.deleteById(id);
-}
-```
-(/user/application/UserApplicationService.java) 
+>The _hasAuthority_-directive checks, if the user has the needed authority during this transaction. Using [SpEL](https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/expressions.html) we can access the parameters of the method. So by reading the UUID from the user that shall be deleted, it is possible to construct the needed authority 'ROLE_USER_XXXXXXX'.
+>
+>```
+>@PreAuthorize("hasAuthority('ROLE_USER_'.concat(#id))")
+>public void deleteUserById(UUID id) {
+>    userDomainService.deleteById(id);
+>}
+>```
+>(/user/application/UserApplicationService.java) 
 
 </details>
 
@@ -84,7 +84,7 @@ public void deleteUserById(UUID id) {
 
 >The _hasAnyAuthority_-directive checks, if the user has at least one of the listed authorities. 
 >For constructing the needed authorities we need the UUID of the project but in this example this UUID is not found in the parameter list. 
->To still get his information, we may access the domain sercive of the ticket and get the projectId of the the specified ticket.
+>To still get his information, we may access the ticket domain service and get the projectId of the specified ticket.
 >
 >```
 >@PreAuthorize("hasAnyAuthority(" +
@@ -96,8 +96,17 @@ public void deleteUserById(UUID id) {
 >}
 >```
 > 
->(/user/application/UserApplicationService.java) 
+>(/tick/application/TicketApplicationService.java)
 
 </details>
+
+<br>
+
+It is possible to define complex conditions with other directives that access multiple services but debugging these has proven to be very difficult. 
+This is why the Ticketing System tries to keep it simple by sticking to the following rules:
+
+1. Only use _hasAuthority_ or _hasAnyAuthority_.
+2. Get the needed IDs by accessing the parameters of the method or make exactly one call to a service. This may require writing new methods in the services. Complex queries should not be writtin inside the conditions (although it would be possible).
+3. The service that gets called has to be part of the aggregate. In the second example the ticket domain service gets called and not the service of another aggregate. This also means that each aggregate should collect the needed data to perform its own security checks. Check out the [events section](the-event-driven-modulith) to find out more about this.
 
 <br>
