@@ -96,7 +96,7 @@ The following examples will illustrate how these checks work:
 >}
 >```
 > 
->(/tick/application/TicketApplicationService.java)
+>(/ticket/application/TicketApplicationService.java)
 
 </details>
 
