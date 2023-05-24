@@ -88,13 +88,53 @@
 <details>
 <summary>Editing account information</summary>
 
-> hey
+> 1. In the upper right corner you will see a round circle that has the first letter of your name on it. Hover over it with your mouse.
+>
+> [[/images/logging-out-0.png]]
+>
+> <br>
+>
+> 2. When hovering over the circle, a menu will drop down. Click on the option 'Profile'.
+>
+> [[/images/edit-account-1.png]]
+>
+> <br>
+>
+> 3. A menu will appear. Type your new name in the name-field. Make sure that the field is not empty. 
+> 
+>      Changing your email address is currently not supported.
+>
+> [[/images/edit-account-2.png]]
+>
+> <br>
+>
+> 4. To confirm the changes click on the 'Change'-Button.
+>
+> [[/images/edit-account-3.png]]
+>
+> <br>
 </details>
 
 <details>
 <summary>Deleting an account</summary>
 
-> hey
+> 1. In the upper right corner you will see a round circle that has the first letter of your name on it. Hover over it with your mouse.
+>
+> [[/images/logging-out-0.png]]
+>
+> <br>
+>
+> 2. When hovering over the circle, a menu will drop down. Click on the option 'Profile'.
+>
+> [[/images/edit-account-1.png]]
+>
+> <br>
+>
+> 3. A menu will appear. Check the box (and all coming boxes) to indicate that you are aware of what you are doing. Then click on the 'Delete my profile'-Button. Afterwards you will get redirected to login.
+>
+> [[/images/delete-account-2.png]]
+>
+> <br>
 </details>
 
 <br>
