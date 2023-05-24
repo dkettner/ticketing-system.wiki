@@ -146,7 +146,35 @@
 <details>
 <summary>Creating a new project</summary>
 
-> hey
+> 1. On the left click on the '+ New Project'-Button.
+>
+> [[/images/create-project-0.png]]
+>
+> <br>
+>
+> 2. A menu will appear. Enter a name and a description for the project. Neither field may be empty.
+>
+> [[/images/create-project-1.png]]
+>
+> <br>
+>
+> 3. Click the 'Create'-Button to create the project. Or click 'Cancel' to abort creation. 
+>
+> [[/images/create-project-2.png]]
+>
+> <br>
+>
+> 4. The new project will appear on the screen together with a success message. Click on the project to open a detailed view.
+>
+> [[/images/create-project-3.png]]
+>
+> <br>
+>
+> 5. The detailed view will show a new but empty project with only one phase which got created by default.
+>
+> [[/images/create-project-4.png]]
+>
+> <br>
 </details>
 
 <details>
