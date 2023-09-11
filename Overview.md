@@ -20,7 +20,7 @@ There are a number of reasons for separating the frontend from the backend like 
 
 **Database:**  [Postgres](https://www.postgresql.org/)
 - Arbitrary choice.
-- Easily exchangebale for other relational databases like [MariaDB](https://mariadb.org/) or [Oracle](https://www.oracle.com/) because the backend uses an ORM framework for tables, queries etc.
+- Easily exchangeable for other relational databases like [MariaDB](https://mariadb.org/) or [Oracle](https://www.oracle.com/) because the backend uses an ORM framework for tables, queries etc.
 
 **Backend:**  [Spring Boot](https://spring.io/projects/spring-boot) (with embedded [Tomcat](https://tomcat.apache.org/) web server)
 - Spring Core provides useful technologies like dependency injection, events, logging, SpEL, ...
