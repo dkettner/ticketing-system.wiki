@@ -444,7 +444,36 @@
 <details>
 <summary>Revoking a membership</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Edit Members'-button. This button will only be visibile if you are an admin of this project. In this example you can see that there is another member in the project.
+>
+> [[/images/change-role-3.png]]
+>
+> <br>
+>
+> 3. You will see all members and their roles. To revoke a membership click on the 'X'-button next to the membership. Beware that each project needs at least one ADMIN. So if you remove yourself and you are the last ADMIN another random MEMBER will become an ADMIN. If the last user leaves a project the project and all its data get deleted.
+>
+> [[/images/delete-membership-0.png]]
+>
+> <br>
+>
+> 4. Confirm the deletion by clicking the 'Delete'-button.
+>
+> [[/images/delete-membership-1.png]]
+>
+> <br>
+>
+> 5. The membership got deleted and the user is no longer a part of the project.
+>
+> [[/images/delete-membership-2.png]]
+>
+> <br>
+>
 </details>
 
 <br>
