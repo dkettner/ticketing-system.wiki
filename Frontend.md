@@ -386,7 +386,28 @@
 <details>
 <summary>Accepting / declining an invitation</summary>
 
-> hey
+> 1. If you got an invitation to a project you will see the blue 'View Invitations'-button on the start page. Click on it.
+>
+> [[/images/invitation-0.png]]
+>
+> <br>
+>
+> 2. To accept click on the 'Accept'-button. To decline click on the 'Decline'-button. Due to technical limitiations right now you will not see the projects name before accepting the invitation. This might get addressed in future versions. In this example it is an invitation to project as a MEMBER (not an ADMIN).
+>
+> [[/images/invitation-1.png]]
+>
+> [[/images/invitation-2.png]]
+>
+> <br>
+>
+> 3. If you accepted the invitation the new project will also get listed on the start page. In this example it is the 'Example Project' of another user. However after clicking on it it becomes obvious that it is a different project than your own 'Example Project': Because it was an invitation to be a MEMBER and not an ADMIN there are no edit or delete buttons present. 
+>
+> [[/images/invitation-3.png]]
+>
+> [[/images/invitation-4.png]]
+>
+> <br>
+>
 </details>
 
 <details>
