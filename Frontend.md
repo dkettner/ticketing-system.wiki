@@ -255,7 +255,6 @@
 >
 </details>
 
-
 <details>
 <summary>Editing a project's phase</summary>
 
@@ -286,6 +285,35 @@
 > 5. In the background you will see that the respective part got updated. 
 >
 > [[/images/edit-phases-2.png]]
+>
+> <br>
+>
+</details>
+
+<details>
+<summary>Deleting a phase from a project</summary>
+
+> 1. Click on the project you want to edit.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Edit'-button. This button will only be visibile if you are an admin of this project.
+>
+> [[/images/edit-project-1.png]]
+>
+> <br>
+>
+> 3. Click on the 'Delete'-button next to the phase you want to delete.
+>
+> [[/images/delete-phase-0.png]]
+>
+> <br>
+>
+> 4. The phase got deleted. 
+>
+> [[/images/delete-phase-1.png]]
 >
 > <br>
 >
