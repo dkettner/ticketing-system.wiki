@@ -413,7 +413,38 @@
 <details>
 <summary>Changing roles and permissions of members</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Edit Members'-button. This button will only be visibile if you are an admin of this project. You can also see that the user 'Luke' is not an ADMIN right now when hovering over their icon.
+>
+> [[/images/change-role-3.png]]
+>
+> <br>
+>
+> 3. You will see all members and their roles. To change a role (and therfore the permissions) click on or drag the slider. Beware that each project needs at least one ADMIN. So you cannot change your own role to MEMBER if your are the only user in this project. 
+>
+> [[/images/change-role-0.png]]
+>
+> <br>
+>
+> 4. In the example the role of Luke got changed from MEMBER to ADMIN. When hovering over the icon of the user you will also see that the status changed to ADMIN.
+>
+> [[/images/change-role-1.png]]
+>
+> [[/images/change-role-2.png]]
+>
+> <br>
+>
+> 5. In the background you will see that the respective part got updated. 
+>
+> [[/images/edit-phases-2.png]]
+>
+> <br>
+>
 </details>
 <details>
 <summary>Revoking a membership</summary>
