@@ -345,7 +345,42 @@
 <details>
 <summary>Inviting other users to a project</summary>
 
-> hey
+> 1. Click on the project you want to invite other users to.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Edit Members'-button. This button will only be visibile if you are an admin of this project.
+>
+> [[/images/invite-user-0.png]]
+>
+> <br>
+>
+> 3. Enter the email of the user you want to invite. This user has to already have an account in the ticketing system.
+>
+> [[/images/invite-user-1.png]]
+>
+> <br>
+>
+> 4. Now press enter on your keyboard to send the invitation.
+>
+> [[/images/invite-user-4.png]]
+>
+> <br>
+>
+> 5. If the invitation was successful you will see a 'Success'-message. Also the projects gets updated to display the changes. However this is only an invitation until the invited user chooses to accept or decline the invitation.
+>
+> [[/images/invite-user-5.png]]
+>
+> <br>
+>
+> 6. When hovering over the icon of the invited user you will see that it is still pending. This also means that the user cannot interact with the project yet and they also cannot get assigned to a ticket until they are a member with an accepted invitation.
+>
+> [[/images/invite-user-6.png]]
+>
+> <br>
+>
 </details>
 
 <details>
