@@ -468,7 +468,7 @@
 >
 > <br>
 >
-> 5. The membership got deleted and the user is no longer a part of the project.
+> 5. The membership got revoked and the user is no longer a part of the project.
 >
 > [[/images/delete-membership-2.png]]
 >
