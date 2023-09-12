@@ -439,13 +439,8 @@
 >
 > <br>
 >
-> 5. In the background you will see that the respective part got updated. 
->
-> [[/images/edit-phases-2.png]]
->
-> <br>
->
 </details>
+
 <details>
 <summary>Revoking a membership</summary>
 
