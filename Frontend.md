@@ -213,6 +213,41 @@
 </details>
 
 <details>
+<summary>Editing a project's phases</summary>
+
+> 1. Click on the project you want to edit.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Edit'-button. This button will only be visibile if you are an admin of this project.
+>
+> [[/images/edit-project-1.png]]
+>
+> <br>
+>
+> 3. Choose one of the phases to edit its name. Make sure that the fields are not empty.
+>
+> [[/images/edit-phases-0.png]]
+>
+> <br>
+>
+> 4. Now click on the 'Change'-button next to the field you edited to actually submit the changes. 
+>
+> [[/images/edit-phases-1.png]]
+>
+> <br>
+>
+> 5. In the background you will see that the respective part got updated. 
+>
+> [[/images/edit-phases-2.png]]
+>
+> <br>
+>
+</details>
+
+<details>
 <summary>Deleting a project</summary>
 
 > hey
