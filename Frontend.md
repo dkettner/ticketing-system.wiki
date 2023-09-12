@@ -213,7 +213,51 @@
 </details>
 
 <details>
-<summary>Editing a project's phases</summary>
+<summary>Deleting a project</summary>
+
+> hey
+</details>
+
+<details>
+<summary>Adding a phase to a project</summary>
+
+> 1. Click on the project you want to edit.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Edit'-button. This button will only be visibile if you are an admin of this project.
+>
+> [[/images/edit-project-1.png]]
+>
+> <br>
+>
+> 3. Enter a name for the new phase. Adding a new phase in between the existing phases is not currently support by the frontend. The backend however does provide an endpoint for that.
+>
+> [[/images/add-phase-0.png]]
+>
+> <br>
+>
+> 4. Now click on the 'Add'-button next to the field you edited to submit the new phase. 
+>
+> [[/images/add-phase-1.png]]
+>
+> <br>
+>
+> 5. The new phase got added to the project. Upon leaving the edit screen you will see that the phase is now displayed in the project as well. 
+>
+> [[/images/add-phase-2.png]]
+>
+> [[/images/add-phase-3.png]]
+>
+> <br>
+>
+</details>
+
+
+<details>
+<summary>Editing a project's phase</summary>
 
 > 1. Click on the project you want to edit.
 >
@@ -245,12 +289,6 @@
 >
 > <br>
 >
-</details>
-
-<details>
-<summary>Deleting a project</summary>
-
-> hey
 </details>
 
 <details>
