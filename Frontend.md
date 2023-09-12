@@ -215,7 +215,30 @@
 <details>
 <summary>Deleting a project</summary>
 
-> hey
+> 1. Click on the project you want to delete.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Delete'-button. This button will only be visibile if you are an admin of this project.
+>
+> [[/images/delete-project-0.png]]
+>
+> <br>
+>
+> 3. Confirm that you want to delete the project. Beware that all tickets in the project will be gone forever (as of now).
+>
+> [[/images/delete-project-1.png]]
+>
+> <br>
+>
+> 4. You get redirected to the start page and the project is gone. 
+>
+> [[/images/delete-project-2.png]]
+>
+> <br>
+>
 </details>
 
 <details>
