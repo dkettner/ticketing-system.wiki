@@ -10,7 +10,9 @@ We will use the [modular design](an-event-driven-modulith#the-pros) of the Ticke
 
 An alternative way to look at it would be to also view the changes in the database as a form of output. In this version the island would actually be treated as a blackbox. However, the following way of thinking and testing felt more natural during development.
 
-From this perspective there are **only two possible types of inputs**: 
+<br>
+
+Following these thoughts, there are **only two possible types of inputs**: 
 1. Incoming HTTP requests.
 
       or
