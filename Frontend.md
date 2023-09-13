@@ -559,9 +559,32 @@
 </details>
 
 <details>
-<summary>Editing a ticket</summary>
+<summary>Editing a ticket's details</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/add-ticket-0.png]]
+>
+> <br>
+>
+> 2. Click on the ticket you want to edit.
+>
+> [[/images/add-ticket-4.png]]
+>
+> <br>
+>
+> 3. Change the fields as you like.
+>
+> [[/images/edit-ticket-0.png]]
+>
+> <br>
+>
+> 4. Click the 'Submit Changes'-button to confirm the changes. In this example we create changed the description and also added a new assignee while removing the old one.
+>
+> [[/images/edit-ticket-1.png]]
+>
+> <br>
+>
 </details>
 
 <details>
