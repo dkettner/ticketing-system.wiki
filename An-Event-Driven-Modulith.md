@@ -149,7 +149,7 @@ Also in this case it stores the consumed data in a dedicated repository for cons
 - This also means that they do not need to keep track of which aggregates need their information. Adding new aggregates which consume data would not mean changes in the code of the publishing aggregates.
 - Changing to an event-driven architecture was also a first step to a modular design which might even lead to what some would call a modulith or a majestic monolith.
 
-    A modulith is a description for an architecture that lies somewhere between microservices and monoliths. By strictly decoupling all modules (or aggregates in this case) one would try to benefit from known advantages of microservices while avoiding their overall complexity. A popular example of a big modulith is Amazon Prime Video: The streaming service [got migrated](https://medium.com/@anshita.bhasin/exploring-amazon-prime-videos-architecture-migrating-from-microservices-to-monolith-for-aacbf9fabc73) from an already existing microservice architecture to a modulith to reduce complexity and costs.
+    A modulith is a description for an architecture that lies somewhere between microservices and monoliths. By strictly decoupling all modules (or aggregates in this case) one would try to benefit from known advantages of microservices while avoiding their overall complexity.
 
 <br>
 
