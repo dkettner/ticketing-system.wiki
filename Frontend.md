@@ -651,10 +651,89 @@
 >
 </details>
 
-<details>
-<summary>Using the Tickets view</summary>
+<br>
 
-> hey
+###
+## Tickets View
+###
+
+<details>
+<summary>Show all tickets of every project</summary>
+
+> 1. Click on the 'Tickets'-card in menu on the left.
+>
+> [[/images/ticket-view-0.png]]
+>
+> <br>
+>
+> 2. You will see all your tickets of every project in a list. You may scroll down to see the other tickets. In this list you will see the title, description, project, phase, due date and assignees of every ticket.
+>
+> [[/images/ticket-view-1.png]]
+>
+> <br>
+>
+</details>
+
+<details>
+<summary>Edit a ticket's details from the tickets view</summary>
+
+> 1. Click on the 'Tickets'-card in menu on the left.
+>
+> [[/images/ticket-view-0.png]]
+>
+> <br>
+>
+> 2. Click on the name of the ticket to open an editing form. Editing works the same as inside the projects view.
+>
+> [[/images/ticket-view-3.png]]
+>
+> <br>
+>
+</details>
+
+<details>
+<summary>Go directly to the project of a ticket from the tickets view</summary>
+
+> 1. Click on the 'Tickets'-card in menu on the left.
+>
+> [[/images/ticket-view-0.png]]
+>
+> <br>
+>
+> 2. Click on the project's name in the list of the ticket. You will be directed to the projects view.
+>
+> [[/images/ticket-view-4.png]]
+>
+> <br>
+>
+</details>
+
+<details>
+<summary>Sorting and filtering the tickets view</summary>
+
+> 1. Click on the 'Tickets'-card in menu on the left.
+>
+> [[/images/ticket-view-0.png]]
+>
+> <br>
+>
+> 2. You will see all your tickets of every project in a list. Use the upper row to apply filters and to sort by names, due dates etc.
+>
+> [[/images/ticket-view-2.png]]
+>
+> <br>
+>
+> 3. 
+> 1 -> Sort the tickets by their names or in reverse.
+> 2 -> Sort the tickets by their projects names or in reverse.
+> 3 -> Filter the projects to show only the tickets of specific projects.
+> 4 -> Sort the tickets by their due dates or in reverse. Tickets with no due dates will get sorted last.
+> 5 -> Filter the tickets by assignees. Filter it to show tickets that have been assigned to you or to show tickets that have no assignee yet.
+>
+> [[/images/ticket-view-5.png]]
+>
+> <br>
+>
 </details>
 
 <br>
