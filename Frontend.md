@@ -270,6 +270,9 @@
 >
 </details>
 
+###
+## Phases
+###
 
 <details>
 <summary>Adding a phase to a project</summary>
@@ -371,6 +374,10 @@
 > <br>
 >
 </details>
+
+###
+## Memberships / Roles
+###
 
 <details>
 <summary>Inviting other users to a project</summary>
