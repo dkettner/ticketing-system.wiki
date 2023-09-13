@@ -9,7 +9,7 @@
 <br>
 
 ###
-## Might take some time, but I will get there eventually
+## Might take some time, but will get there eventually
 ###
 - [ ] building a CI/CD pipeline
 - [ ] reworking the event-driven approach (RabbitMQ?) to address race conditions
