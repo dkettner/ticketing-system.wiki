@@ -207,6 +207,7 @@ public void consumeUserCreatedEventTest() throws Exception {
 ###
 
 - As mentioned above, this approach is still missing unit tests.
+- Many things get tested together within one test block. It is a rather naive approach to save time.
 - There may be race conditions which only appear in stress tests with multiple requests/events coming at once. Currently there are no stress tests.
 
 <br>
