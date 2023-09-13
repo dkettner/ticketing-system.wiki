@@ -114,7 +114,7 @@ MembershipAcceptedEvent membershipAcceptedEvent = (MembershipAcceptedEvent) even
 ## Examples
 ###
 
-The following two examples will illustrate how the [testing strategy](#testing-philosophy) got implemented. 
+The following two examples will illustrate how the [testing strategy](#testing-strategy) got implemented. 
 
 ### 1. Example: Incoming HTTP request.
 
