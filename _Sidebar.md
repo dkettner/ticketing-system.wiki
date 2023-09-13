@@ -51,7 +51,7 @@
     - [The Chosen Approach ](security#the-chosen-approach)
     - [Implementing Authorization ](security#implementing-authorization)
 - ### [[Testing]]
-    - [Testing Philosphy ](testing#testing-philosophy)
+    - [Testing Strategy ](testing#testing-strategy)
     - [EventCatcher ](testing#eventcatcher)
     - [Examples ](testing#examples)
     - [Problems ](testing#problems)
