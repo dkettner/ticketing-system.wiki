@@ -526,7 +526,36 @@
 <details>
 <summary>Creating a new ticket</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/add-ticket-0.png]]
+>
+> <br>
+>
+> 2. Click on the '+ New Ticket'.
+>
+> [[/images/add-ticket-1.png]]
+>
+> <br>
+>
+> 3. Fill in the form. Only the title and the description fields are mandatory.
+>
+> [[/images/add-ticket-2.png]]
+>
+> <br>
+>
+> 4. Click the 'Create Ticket'-button to submit the ticket. In this example we create a ticket to get some black coffee from Starbucks. It also has a due date and an assignee.
+>
+> [[/images/add-ticket-3.png]]
+>
+> <br>
+>
+> 5. The new ticket got created and it was moved to the first phase of the project by default.
+>
+> [[/images/add-ticket-4.png]]
+>
+> <br>
+>
 </details>
 
 <details>
