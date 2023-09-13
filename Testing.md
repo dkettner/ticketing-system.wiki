@@ -1,5 +1,5 @@
 ###
-## Testing Philosophy
+## Testing Strategy
 ###
 
 Due to the complexity of event-driven software testing is not straightforward and a strategy is needed. 
