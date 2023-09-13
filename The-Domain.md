@@ -56,6 +56,10 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Mail
 
 <br>
 
+Some choices regarding the implementation of certain domain rules require dedicated explanations to make sense. The following notes point out these choices or reflect on them.
+
+<br>
+
 ###
 ## User
 ###
