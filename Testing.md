@@ -4,17 +4,27 @@
 
 Due to the complexity of event-driven software testing is not straightforward and a strategy is needed. 
 
-To test the interaction of multiple software components (which will mostly be the case when testing events) integration tests are needed. Adding unit tests would have been the most thorough approach but it would also have taken a lot more time. Eventually unit tests will also get added but for now there will only be integration tests.
+To test the interaction of multiple software components (which will mostly be the case when testing events) integration tests are needed. Adding unit tests would have been the most thorough approach but it would also have taken a lot more time. Eventually unit tests should also get added but for now there will only be integration tests.
 
-We will use the [modular design](an-event-driven-modulith#the-pros) of the Ticketing System to think of each aggregate as an isolated box which may get input from outside. So it is not a blackbox (which would mean that we do not care what actually happens inside) but rather an island and we do not exactly know (or care) what is outside.
+We will use the [modular design](an-event-driven-modulith#the-pros) of the Ticketing System to think of each aggregate as an isolated box which may get input from outside. So it is not a blackbox (meaning that we are actually able to look inside) but rather an island and we do not exactly know (or care) what is outside.
 
-From this perspective there are only two possible types of inputs: Incoming HTTP requests or events of other aggregates. 
+From this perspective there are **only two possible types of inputs**: 
+1. Incoming HTTP requests.
 
-There are also only two possible outputs: The HTTP response and/or outgoing events (events that the aggregate itself publishes for the outer world in response to the input).
+      or
+
+2. Events of other aggregates. 
+
+There are also **only two possible outputs**: 
+1. The HTTP response.
+
+      and/or 
+
+2. Outgoing events (events that the aggregate itself publishes for the outer world in response to the input).
 
 <br>
 
-Now we will get to the actual testing strategy. Each test has the same structure:
+Now to the actual testing strategy. Each test has the same structure:
 1. Starting the [EventCatcher](#eventcatcher). A tool written for these tests to catch outgoing events.
 2. Mocking the input (HTTP request or event).
 3. Checking if the output is as expected. This means checking both types of possible outputs: The HTTP response (if applicable) and also the outgoing events (did the aggregate publish the correct events with the expected content).
