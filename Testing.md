@@ -6,7 +6,7 @@ Due to the complexity of event-driven software testing is not straightforward an
 
 To test the interaction of multiple software components (which will mostly be the case when testing events) integration tests are needed. Adding unit tests would have been the most thorough approach but it would also have taken a lot more time. Eventually unit tests should also get added but for now there will only be rather naive form of integration tests.
 
-We will use the [modular design](an-event-driven-modulith#the-pros) of the Ticketing System to think of each aggregate as an isolated box which may get input from outside. So it is not a blackbox (meaning that we are actually able to look inside -> the database) but rather an island and we do not exactly know (or care) what is outside. 
+We will use the [modular design](an-event-driven-modulith#the-solution) of the Ticketing System to think of each aggregate as an isolated box which may get input from outside. So it is not a blackbox (meaning that we are actually able to look inside -> the database) but rather an island and we do not exactly know (or care) what is outside. 
 
 An alternative way to look at it would be to also view the changes in the database as a form of output. In this version the island would actually be treated as a blackbox. However, the following way of thinking and testing felt more natural during development.
 
