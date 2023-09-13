@@ -19,6 +19,7 @@
     - [Phases ](frontend#phases)
     - [Memberships / Roles ](frontend#memberships--roles)
     - [Tickets ](frontend#tickets)
+    - [Tickets View ](frontend#tickets-view)
 
 ***
 
