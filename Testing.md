@@ -26,6 +26,9 @@ There are also **only two possible outputs**:
 
 2. Outgoing events (events that the aggregate itself publishes for the outer world in response to the input).
 
+What did actually take place on the island?
+-> Checking the database.
+
 <br>
 
 Now to the actual testing strategy. Each test has the same structure:
