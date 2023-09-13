@@ -242,6 +242,36 @@
 </details>
 
 <details>
+<summary>Leaving a project</summary>
+
+> 1. Click on the project you want to leave.
+>
+> [[/images/edit-project-0.png]]
+>
+> <br>
+>
+> 2. In the projects view click on the 'Leave Project'-button. This button is visible regardless of your role within the project. If you leave a project, you will no longer be a part of it. Also, if you are already the last user of the project, the project will get deleted entirely. 
+>
+> [[/images/leave-project-0.png]]
+>
+> <br>
+>
+> 3. Confirm that you want to leave the project.
+>
+> [[/images/leave-project-1.png]]
+>
+> <br>
+>
+> 4. You get redirected to the start page and the project is gone.  
+>
+> [[/images/delete-project-2.png]]
+>
+> <br>
+>
+</details>
+
+
+<details>
 <summary>Adding a phase to a project</summary>
 
 > 1. Click on the project you want to edit.
