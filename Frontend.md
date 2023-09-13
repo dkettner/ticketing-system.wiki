@@ -526,19 +526,129 @@
 <details>
 <summary>Creating a new ticket</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/add-ticket-0.png]]
+>
+> <br>
+>
+> 2. Click on the '+ New Ticket'.
+>
+> [[/images/add-ticket-1.png]]
+>
+> <br>
+>
+> 3. Fill in the form. Only the title and the description fields are mandatory.
+>
+> [[/images/add-ticket-2.png]]
+>
+> <br>
+>
+> 4. Click the 'Create Ticket'-button to submit the ticket. In this example we create a ticket to get some black coffee from Starbucks. It also has a due date and an assignee.
+>
+> [[/images/add-ticket-3.png]]
+>
+> <br>
+>
+> 5. The new ticket got created and it was moved to the first phase of the project by default.
+>
+> [[/images/add-ticket-4.png]]
+>
+> <br>
+>
 </details>
 
 <details>
-<summary>Editing a ticket</summary>
+<summary>Editing a ticket's details</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/add-ticket-0.png]]
+>
+> <br>
+>
+> 2. Click on the ticket you want to edit.
+>
+> [[/images/add-ticket-4.png]]
+>
+> <br>
+>
+> 3. Change the fields as you like.
+>
+> [[/images/edit-ticket-0.png]]
+>
+> <br>
+>
+> 4. Click the 'Submit Changes'-button to confirm the changes. In this example we create changed the description and also added a new assignee while removing the old one.
+>
+> [[/images/edit-ticket-1.png]]
+>
+> <br>
+>
+</details>
+
+<details>
+<summary>Moving a ticket to a different phase</summary>
+
+> 1. Click on the project.
+>
+> [[/images/add-ticket-0.png]]
+>
+> <br>
+>
+> 2. Click on the ticket you want to move and HOLD it.
+>
+> [[/images/add-ticket-4.png]]
+>
+> <br>
+>
+> 3. While holding the mouse button, start moving the ticket to a different column. You will see a projection of the actual ticket under your mouse cursor.
+>
+> [[/images/move-ticket-0.png]]
+>
+> <br>
+>
+> 4. Keep on holding the mouse button and moving the projection of the ticket until the actual ticket gets displayed in the new column.
+>
+> [[/images/move-ticket-1.png]]
+>
+> <br>
+>
+> 5. Release the button and the actual ticket will be moved to the new phase. That's it!
+>
+> [[/images/move-ticket-2.png]]
+>
+> <br>
+>
 </details>
 
 <details>
 <summary>Deleting a ticket</summary>
 
-> hey
+> 1. Click on the project.
+>
+> [[/images/add-ticket-0.png]]
+>
+> <br>
+>
+> 2. Click on the ticket you want to delete.
+>
+> [[/images/add-ticket-4.png]]
+>
+> <br>
+>
+> 3. Click on the 'Delete'-button in the upper right of the editing form.
+>
+> [[/images/delete-ticket-0.png]]
+>
+> <br>
+>
+> 4. The ticket will be gone.
+>
+> [[/images/delete-ticket-1.png]]
+>
+> <br>
+>
 </details>
 
 <details>
