@@ -4,7 +4,7 @@
 
 * Before starting the installation, make sure that you have [Docker](https://www.docker.com/) with [Docker Compose](https://docs.docker.com/compose/install/) installed on your hosting machine.
 * It is recommended that you already know how to use Docker.
-* You also should not be afraid to use a terminal.
+* You also should be able to use a terminal and perform basic tasks like navigating.
 
 <br>
 
