@@ -56,7 +56,9 @@ Each rectangle represents an aggregate in the Ticketing System (apart from 'Mail
 
 <br>
 
-<br>
+
+***
+
 
 <br>
 
