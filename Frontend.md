@@ -270,6 +270,8 @@
 >
 </details>
 
+<br>
+
 ###
 ## Phases
 ###
@@ -374,6 +376,8 @@
 > <br>
 >
 </details>
+
+<br>
 
 ###
 ## Memberships / Roles
