@@ -723,14 +723,51 @@
 >
 > <br>
 >
-> 3. 
-> 1 -> Sort the tickets by their names or in reverse.
-> 2 -> Sort the tickets by their projects names or in reverse.
-> 3 -> Filter the projects to show only the tickets of specific projects.
-> 4 -> Sort the tickets by their due dates or in reverse. Tickets with no due dates will get sorted last.
-> 5 -> Filter the tickets by assignees. Filter it to show tickets that have been assigned to you or to show tickets that have no assignee yet.
+> 3. Apply filters and sort the tickets.
+>
+>     1 -> Sort the tickets by their names or in reverse.
+>
+>     2 -> Sort the tickets by their projects names or in reverse.
+>
+>     3 -> Filter the projects to show only the tickets of specific projects.
+>
+>     4 -> Sort the tickets by their due dates or in reverse. Tickets with no due dates will get sorted last.
+>
+>     5 -> Filter the tickets by assignees. Filter it to show tickets that have been assigned to you or to show tickets that have no assignee yet.
 >
 > [[/images/ticket-view-5.png]]
+>
+> <br>
+>
+</details>
+
+<details>
+<summary>Examples of filtered and sorted tickets</summary>
+
+> 1. 
+>
+> Filters: Only the tickets of two specific projects ('Finish the Ticketing System' and 'Plan the vacation to Rome'), only tickets assigned to me.
+> Sorted by due dates.
+>
+> [[/images/ticket-view-6.png]]
+>
+> <br>
+>
+> 2. 
+>
+> Filters: Only the tickets of one specific project ('Reading all chapters of the Silmarillion').
+> Sorted by the tickets' names.
+>
+> [[/images/ticket-view-7.png]]
+>
+> <br>
+>
+> 3. 
+>
+> Filters: Only the tickets that are not assigned to anyone.
+> Sorted by the projects' names.
+>
+> [[/images/ticket-view-8.png]]
 >
 > <br>
 >
