@@ -744,28 +744,19 @@
 <details>
 <summary>Examples of filtered and sorted tickets</summary>
 
-> 1. 
->
-> Filters: Only the tickets of two specific projects ('Finish the Ticketing System' and 'Plan the vacation to Rome'), only tickets assigned to me.
-> Sorted by due dates.
+> 1. Tickets assigned to me of two specific projects, sorted by due dates.
 >
 > [[/images/ticket-view-6.png]]
 >
 > <br>
 >
-> 2. 
->
-> Filters: Only the tickets of one specific project ('Reading all chapters of the Silmarillion').
-> Sorted by the tickets' names.
+> 2. Of one specific project, sorted by ticket title.
 >
 > [[/images/ticket-view-7.png]]
 >
 > <br>
 >
-> 3. 
->
-> Filters: Only the tickets that are not assigned to anyone.
-> Sorted by the projects' names.
+> 3. Unassigned tickets of all projects, sorted by their project's name.
 >
 > [[/images/ticket-view-8.png]]
 >
