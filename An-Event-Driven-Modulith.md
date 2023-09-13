@@ -151,8 +151,6 @@ Also in this case it stores the consumed data in a dedicated repository for cons
 
     A modulith is a description for an architecture that lies somewhere between microservices and monoliths. By strictly decoupling all modules (or aggregates in this case) one would try to benefit from known advantages of microservices while avoiding their overall complexity. A popular example of a big modulith is Amazon Prime Video: The streaming service [got migrated](https://medium.com/@anshita.bhasin/exploring-amazon-prime-videos-architecture-migrating-from-microservices-to-monolith-for-aacbf9fabc73) from an already existing microservice architecture to a modulith to reduce complexity and costs.
 
-    Martin Fowler also published an [article](https://martinfowler.com/bliki/MonolithFirst.html) talking about the benefits of a modular design in a monolith and eventually transforming it to microservices instead of starting with a microservice architecture from the beginning. Still, he insists that - following the YAGNI principle - this should only be done if the need actually arises (it probably will not).
-
 <br>
 
 ###
