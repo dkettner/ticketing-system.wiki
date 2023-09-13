@@ -16,6 +16,8 @@
 - ### [[Frontend]]
     - [Accounts ](frontend#accounts)
     - [Projects ](frontend#projects)
+    - [Phases ](frontend#phases)
+    - [Memberships / Roles ](frontend#memberships--roles)
     - [Tickets ](frontend#tickets)
 
 ***
