@@ -14,7 +14,7 @@ Please check out the full API specification in a dynamic UI over at [Swagger](ht
 
 Please read about how permissions work in the dedicated section about [authorization](security#implementing-authorization).
 
-To change the permissions required for a specific task or query, go the application service of the related aggregate. This is where the system checks if a user is allowed to do what they want to do.
+To change the permissions required for a specific task or query, go to the application service of the related aggregate. This is where the system checks if a user is allowed to do what they want to do.
 Change the specified condition in the @PreAuthorize annotation to adjust the required permissions. Beware of the twisted syntax of [SpEL](https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/expressions.html).
 
 In this example we will change the required permission for changing the details (name and description) of a project. The code below shows that normally only project admins are allowed to patch a project. 
